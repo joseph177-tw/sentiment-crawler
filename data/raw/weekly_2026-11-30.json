@@ -1,0 +1,128 @@
+{
+  "end_date": "2026-11-30",
+  "week_days": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30"
+  ],
+  "this_week": {
+    "total": 1198,
+    "positive": 0,
+    "neutral": 1198,
+    "negative": 0
+  },
+  "prev_week": {
+    "total": 1382,
+    "positive": 0,
+    "neutral": 1382,
+    "negative": 0
+  },
+  "volume_change_pct": -13.3,
+  "top_topics": [
+    {
+      "title": "[閒聊] 2026/11/24 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795480215.A.F93.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 886,
+      "boo": 76,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/11/26 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795653127.A.E1B.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 889,
+      "boo": 103,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/11/27 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795739466.A.4BE.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 881,
+      "boo": 112,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/11/26 盤後閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795672815.A.A45.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 853,
+      "boo": 92,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/11/25 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795566639.A.5A3.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 835,
+      "boo": 99,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/11/27 盤後閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795759207.A.837.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 762,
+      "boo": 103,
+      "mentions_company": 0
+    },
+    {
+      "title": "[情報] 台股前十大漲點紀錄(今天第一名)",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795498492.A.EEA.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 594,
+      "boo": 4,
+      "mentions_company": 0
+    },
+    {
+      "title": "Re: [新聞]金融巨鱷盯上AI泡沫！索羅斯基金Q3狠砍輝達",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795605208.A.54A.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 568,
+      "boo": 89,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/11/24 盤後閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795500011.A.4F8.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 490,
+      "boo": 55,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 現在散戶圖走到哪裡了？",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795573726.A.9D9.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 441,
+      "boo": 32,
+      "mentions_company": 0
+    }
+  ],
+  "topic_gaps": []
+}
