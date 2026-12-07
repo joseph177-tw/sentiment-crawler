@@ -1,0 +1,128 @@
+{
+  "end_date": "2026-12-07",
+  "week_days": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07"
+  ],
+  "this_week": {
+    "total": 1030,
+    "positive": 0,
+    "neutral": 1030,
+    "negative": 0
+  },
+  "prev_week": {
+    "total": 1403,
+    "positive": 0,
+    "neutral": 1403,
+    "negative": 0
+  },
+  "volume_change_pct": -26.6,
+  "top_topics": [
+    {
+      "title": "[閒聊] 2026/12/01 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796085014.A.3B1.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 937,
+      "boo": 120,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/11/30 盤後閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796018405.A.0F7.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 872,
+      "boo": 127,
+      "mentions_company": 0
+    },
+    {
+      "title": "[情報] 黃仁勳出席參議院公開聽證(中文直播)",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796309036.A.07D.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 777,
+      "boo": 45,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/04 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796344206.A.315.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 846,
+      "boo": 116,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/02 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796171404.A.3D2.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 865,
+      "boo": 137,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/02 盤後閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796191219.A.E34.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 829,
+      "boo": 115,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/01 盤後閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796104804.A.0DB.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 816,
+      "boo": 113,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/04 盤後閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796364005.A.E68.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 736,
+      "boo": 83,
+      "mentions_company": 0
+    },
+    {
+      "title": "[新聞] 快訊／股神巴菲特逝世　享耆壽96歲",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796167847.A.FCE.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 426,
+      "boo": 5,
+      "mentions_company": 0
+    },
+    {
+      "title": "[新聞] 黃仁勳離開眾院不發一語　稱「我不記得了",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796179137.A.E29.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 455,
+      "boo": 44,
+      "mentions_company": 0
+    }
+  ],
+  "topic_gaps": []
+}
