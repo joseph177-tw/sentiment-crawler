@@ -1,0 +1,128 @@
+{
+  "end_date": "2026-12-14",
+  "week_days": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14"
+  ],
+  "this_week": {
+    "total": 1291,
+    "positive": 0,
+    "neutral": 1291,
+    "negative": 0
+  },
+  "prev_week": {
+    "total": 1238,
+    "positive": 0,
+    "neutral": 1238,
+    "negative": 0
+  },
+  "volume_change_pct": 4.3,
+  "top_topics": [
+    {
+      "title": "[閒聊] 2026/12/09 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796776203.A.7F1.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 816,
+      "boo": 101,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/10 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796862603.A.AA3.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 822,
+      "boo": 113,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/10 盤後閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796882410.A.BFC.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 789,
+      "boo": 81,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/08 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796689804.A.531.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 803,
+      "boo": 115,
+      "mentions_company": 0
+    },
+    {
+      "title": "[創作] 做了一個鄉民韭菜公園網站",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796870517.A.AA3.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 665,
+      "boo": 6,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/11 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796949033.A.034.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 709,
+      "boo": 95,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/11 盤後閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796968827.A.325.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 584,
+      "boo": 71,
+      "mentions_company": 0
+    },
+    {
+      "title": "[新聞] 台積電是台灣矽盾？張忠謀稱不這麼認為",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796826372.A.206.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 521,
+      "boo": 48,
+      "mentions_company": 0
+    },
+    {
+      "title": "[新聞] 張忠謀稱台積電赴美因缺電  經部反擊：",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796884480.A.774.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 553,
+      "boo": 123,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/09 盤後閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796796005.A.FFF.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 447,
+      "boo": 48,
+      "mentions_company": 0
+    }
+  ],
+  "topic_gaps": []
+}
