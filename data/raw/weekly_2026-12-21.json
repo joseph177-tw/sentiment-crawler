@@ -1,0 +1,128 @@
+{
+  "end_date": "2026-12-21",
+  "week_days": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+  ],
+  "this_week": {
+    "total": 1039,
+    "positive": 0,
+    "neutral": 1039,
+    "negative": 0
+  },
+  "prev_week": {
+    "total": 1498,
+    "positive": 0,
+    "neutral": 1498,
+    "negative": 0
+  },
+  "volume_change_pct": -30.6,
+  "top_topics": [
+    {
+      "title": "[閒聊] 2026/12/17 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797467412.A.6B1.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 836,
+      "boo": 104,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/18 盤後閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797573608.A.D39.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 792,
+      "boo": 82,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/18 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797553830.A.E17.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 833,
+      "boo": 140,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/17 盤後閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797487255.A.4E1.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 770,
+      "boo": 91,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/16 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797381009.A.9AF.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 749,
+      "boo": 80,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/16 盤後閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797400828.A.65F.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 738,
+      "boo": 115,
+      "mentions_company": 0
+    },
+    {
+      "title": "[情報] 115年12月16日 三大法人買賣金額統計表",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797405093.A.6FA.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 474,
+      "boo": 28,
+      "mentions_company": 0
+    },
+    {
+      "title": "[新聞] 眾議員大轉彎 籲支持輝達、讚黃仁勳是貝",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797402091.A.63C.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 446,
+      "boo": 43,
+      "mentions_company": 0
+    },
+    {
+      "title": "[請益] 為什麼這陣子跌這麼多都沒有畢業潮",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797347945.A.7DD.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 402,
+      "boo": 47,
+      "mentions_company": 0
+    },
+    {
+      "title": "[情報] 商務部長Lutnick 預計22:00 出席聽證會",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797507297.A.E40.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 359,
+      "boo": 15,
+      "mentions_company": 0
+    }
+  ],
+  "topic_gaps": []
+}
