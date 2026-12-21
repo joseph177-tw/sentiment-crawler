@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-20T10:23:20.582242+08:00",
-  "total_posts_scanned": 6739,
+  "generated_at": "2026-12-21T10:30:53.847277+08:00",
+  "total_posts_scanned": 6805,
   "keywords": [
     {
       "word": "AI",
-      "count": 743,
-      "total_engagement": 17147,
+      "count": 751,
+      "total_engagement": 17405,
       "sources": {
-        "News·Yahoo奇摩財經": 447,
-        "PTT·Stock": 295,
+        "News·Yahoo奇摩財經": 448,
+        "PTT·Stock": 302,
         "PTT·Bank_Service": 1
       },
       "posts": [
@@ -52,9 +52,9 @@
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
-          "push": 324,
-          "boo": 39,
-          "day": "2026-12-20"
+          "push": 326,
+          "boo": 40,
+          "day": "2026-12-21"
         },
         {
           "title": "[請益] 20261109散戶圖走到哪裡了？",
@@ -277,6 +277,17 @@
           "day": "2026-09-16"
         },
         {
+          "title": "[新聞] Anthropic祭出重大AI安全限制！下一代Opu",
+          "summary": "[新聞] Anthropic祭出重大AI安全限制！下一代Opu",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797668175.A.64D.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 117,
+          "boo": 21,
+          "day": "2026-12-21"
+        },
+        {
           "title": "[新聞] OpenAI、Anthropic前研究員離職：拿全人",
           "summary": "OpenAI及Anthropic前研究員示警AI發展風險，指控業界罔顧安全加速超級智慧開發。",
           "url": "https://www.ptt.cc/bbs/Stock/M.1788944143.A.897.html",
@@ -308,17 +319,6 @@
           "push": 112,
           "boo": 21,
           "day": "2026-11-18"
-        },
-        {
-          "title": "[新聞] Anthropic祭出重大AI安全限制！下一代Opu",
-          "summary": "[新聞] Anthropic祭出重大AI安全限制！下一代Opu",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797668175.A.64D.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 111,
-          "boo": 20,
-          "day": "2026-12-20"
         },
         {
           "title": "[情報] 3231 緯創 115年8月營收",
@@ -687,11 +687,11 @@
     },
     {
       "word": "美元",
-      "count": 344,
-      "total_engagement": 5210,
+      "count": 348,
+      "total_engagement": 5319,
       "sources": {
-        "News·Yahoo奇摩財經": 257,
-        "PTT·Stock": 82,
+        "News·Yahoo奇摩財經": 260,
+        "PTT·Stock": 83,
         "PTT·Bank_Service": 5
       },
       "posts": [
@@ -916,6 +916,17 @@
           "day": "2026-11-13"
         },
         {
+          "title": "[新聞] Anthropic擬貸170億美元 購輝達晶片",
+          "summary": "[新聞] Anthropic擬貸170億美元 購輝達晶片",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797727541.A.5BB.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 62,
+          "boo": 21,
+          "day": "2026-12-21"
+        },
+        {
           "title": "[新聞] 目標價500砍到200美元！輝達遭罕見降評",
           "summary": "[新聞] 目標價500砍到200美元！輝達遭罕見降評",
           "url": "https://www.ptt.cc/bbs/Stock/M.1794447947.A.5CB.html",
@@ -1013,27 +1024,16 @@
           "push": 54,
           "boo": 8,
           "day": "2026-12-03"
-        },
-        {
-          "title": "Re: [新聞] 連鎖效應？輝達5千億美元融資計畫恐喊卡",
-          "summary": "Re: [新聞] 連鎖效應？輝達5千億美元融資計畫恐喊卡",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794706129.A.039.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 40,
-          "boo": 19,
-          "day": "2026-11-16"
         }
       ]
     },
     {
       "word": "仁勳",
-      "count": 330,
-      "total_engagement": 30370,
+      "count": 336,
+      "total_engagement": 30649,
       "sources": {
-        "PTT·Stock": 263,
-        "News·Yahoo奇摩財經": 67
+        "PTT·Stock": 268,
+        "News·Yahoo奇摩財經": 68
       },
       "posts": [
         {
@@ -1370,11 +1370,11 @@
     },
     {
       "word": "美國",
-      "count": 327,
-      "total_engagement": 11428,
+      "count": 329,
+      "total_engagement": 11543,
       "sources": {
-        "News·Yahoo奇摩財經": 202,
-        "PTT·Stock": 124,
+        "News·Yahoo奇摩財經": 203,
+        "PTT·Stock": 125,
         "PTT·Bank_Service": 1
       },
       "posts": [
@@ -1522,6 +1522,17 @@
           "day": "2026-09-07"
         },
         {
+          "title": "[新聞] 美國出口黑名單新增47個實體 台灣占12筆",
+          "summary": "[新聞] 美國出口黑名單新增47個實體 台灣占12筆",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797642235.A.2FE.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 203,
+          "boo": 12,
+          "day": "2026-12-21"
+        },
+        {
           "title": "[情報] 美國10月核心PCE物價指數&初請失業金",
           "summary": "[情報] 美國10月核心PCE物價指數&初請失業金",
           "url": "https://www.ptt.cc/bbs/Stock/M.1795613441.A.B9C.html",
@@ -1531,17 +1542,6 @@
           "push": 199,
           "boo": 10,
           "day": "2026-11-26"
-        },
-        {
-          "title": "[新聞] 美國出口黑名單新增47個實體 台灣占12筆",
-          "summary": "[新聞] 美國出口黑名單新增47個實體 台灣占12筆",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797642235.A.2FE.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 196,
-          "boo": 12,
-          "day": "2026-12-20"
         },
         {
           "title": "[情報] 美國11月份CPI",
@@ -1654,6 +1654,17 @@
           "day": "2026-12-08"
         },
         {
+          "title": "[情報] 2345 智邦 澄清美國出口管制實體清單相關",
+          "summary": "[情報] 2345 智邦 澄清美國出口管制實體清單相關",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797677594.A.3A8.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 125,
+          "boo": 13,
+          "day": "2026-12-21"
+        },
+        {
           "title": "[新聞] 川普再喊最高稅率300%：全球欺負美國多年",
           "summary": "[新聞] 川普再喊最高稅率300%：全球欺負美國多年",
           "url": "https://www.ptt.cc/bbs/Stock/M.1796460637.A.E30.html",
@@ -1696,26 +1707,15 @@
           "push": 113,
           "boo": 9,
           "day": "2026-09-10"
-        },
-        {
-          "title": "[情報] 2345 智邦 澄清美國出口管制實體清單相關",
-          "summary": "[情報] 2345 智邦 澄清美國出口管制實體清單相關",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797677594.A.3A8.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 110,
-          "boo": 11,
-          "day": "2026-12-20"
         }
       ]
     },
     {
       "word": "輝達",
-      "count": 308,
-      "total_engagement": 22320,
+      "count": 310,
+      "total_engagement": 22436,
       "sources": {
-        "PTT·Stock": 242,
+        "PTT·Stock": 244,
         "News·Yahoo奇摩財經": 66
       },
       "posts": [
@@ -1918,6 +1918,17 @@
           "day": "2026-11-10"
         },
         {
+          "title": "[新聞] 輝達不賣晶片反而更賺？伯恩斯坦揭「以租",
+          "summary": "[新聞] 輝達不賣晶片反而更賺？伯恩斯坦揭「以租",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797671949.A.3A7.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 225,
+          "boo": 31,
+          "day": "2026-12-21"
+        },
+        {
           "title": "[新聞] 比爾蓋茲不認為「黃仁勳無可取代」：輝達",
           "summary": "[新聞] 比爾蓋茲不認為「黃仁勳無可取代」：輝達",
           "url": "https://www.ptt.cc/bbs/Stock/M.1797051878.A.1E2.html",
@@ -1927,17 +1938,6 @@
           "push": 190,
           "boo": 61,
           "day": "2026-12-13"
-        },
-        {
-          "title": "[新聞] 輝達不賣晶片反而更賺？伯恩斯坦揭「以租",
-          "summary": "[新聞] 輝達不賣晶片反而更賺？伯恩斯坦揭「以租",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797671949.A.3A7.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 216,
-          "boo": 30,
-          "day": "2026-12-20"
         },
         {
           "title": "[新聞] 輝達董事長「重申不讓黃仁勳回鍋」",
@@ -2394,10 +2394,10 @@
     },
     {
       "word": "市場",
-      "count": 289,
+      "count": 291,
       "total_engagement": 10653,
       "sources": {
-        "News·Yahoo奇摩財經": 202,
+        "News·Yahoo奇摩財經": 204,
         "PTT·Stock": 86,
         "PTT·Bank_Service": 1
       },
@@ -3078,11 +3078,11 @@
     },
     {
       "word": "中國",
-      "count": 197,
-      "total_engagement": 7384,
+      "count": 204,
+      "total_engagement": 7666,
       "sources": {
-        "PTT·Stock": 105,
-        "News·Yahoo奇摩財經": 92
+        "PTT·Stock": 110,
+        "News·Yahoo奇摩財經": 94
       },
       "posts": [
         {
@@ -3128,6 +3128,17 @@
           "push": 205,
           "boo": 14,
           "day": "2026-11-25"
+        },
+        {
+          "title": "[新聞] 川普：「把黃仁勳逼太緊」他恐投奔中國！",
+          "summary": "[新聞] 川普：「把黃仁勳逼太緊」他恐投奔中國！",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797757307.A.B12.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 195,
+          "boo": 16,
+          "day": "2026-12-21"
         },
         {
           "title": "[新聞] 偷用美 AI 翻車！解放軍要中國模型抓異常",
@@ -3403,17 +3414,6 @@
           "push": 80,
           "boo": 0,
           "day": "2026-09-07"
-        },
-        {
-          "title": "[新聞] 鴻海又遭勒索！駭客秀中國廠樣本　限期",
-          "summary": "[新聞] 鴻海又遭勒索！駭客秀中國廠樣本　限期",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796094620.A.82E.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 73,
-          "boo": 4,
-          "day": "2026-12-01"
         }
       ]
     },
@@ -3760,10 +3760,10 @@
     },
     {
       "word": "科技",
-      "count": 189,
+      "count": 190,
       "total_engagement": 2479,
       "sources": {
-        "News·Yahoo奇摩財經": 138,
+        "News·Yahoo奇摩財經": 139,
         "PTT·Stock": 50,
         "PTT·Bank_Service": 1
       },
@@ -4102,10 +4102,10 @@
     },
     {
       "word": "銀行",
-      "count": 187,
-      "total_engagement": 2972,
+      "count": 188,
+      "total_engagement": 2982,
       "sources": {
-        "PTT·Bank_Service": 125,
+        "PTT·Bank_Service": 126,
         "News·Yahoo奇摩財經": 43,
         "PTT·Stock": 19
       },
@@ -4306,7 +4306,7 @@
           "sentiment": "neutral",
           "push": 32,
           "boo": 2,
-          "day": "2026-12-20"
+          "day": "2026-12-21"
         },
         {
           "title": "Re: [情報] 華南銀行+APP填問券拿兌換券",
@@ -4317,7 +4317,7 @@
           "sentiment": "neutral",
           "push": 34,
           "boo": 0,
-          "day": "2026-12-20"
+          "day": "2026-12-21"
         },
         {
           "title": "[新聞] 銀行交易受威脅！OpenAI、Anthropic罕見",
@@ -4427,7 +4427,7 @@
           "sentiment": "neutral",
           "push": 24,
           "boo": 0,
-          "day": "2026-12-20"
+          "day": "2026-12-21"
         },
         {
           "title": "[閒聊] 玉山網路銀行UI變得跟行動銀行一樣超難用",
@@ -4445,7 +4445,7 @@
     {
       "word": "上市",
       "count": 186,
-      "total_engagement": 6311,
+      "total_engagement": 6312,
       "sources": {
         "PTT·Stock": 144,
         "News·Yahoo奇摩財經": 42
@@ -4784,9 +4784,350 @@
       ]
     },
     {
+      "word": "台積電",
+      "count": 184,
+      "total_engagement": 8745,
+      "sources": {
+        "News·Yahoo奇摩財經": 93,
+        "PTT·Stock": 91
+      },
+      "posts": [
+        {
+          "title": "[閒聊] 2026/09/02 盤後閒聊",
+          "summary": "台股收盤重挫784點，跌幅1.67%，台積電大跌55元為最大壓力來源。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788328802.A.1EA.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "negative",
+          "push": 873,
+          "boo": 111,
+          "day": "2026-09-03"
+        },
+        {
+          "title": "[新聞] 張忠謀稱台積電赴美因缺電  經部反擊：",
+          "summary": "[新聞] 張忠謀稱台積電赴美因缺電  經部反擊：",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796884480.A.774.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 553,
+          "boo": 123,
+          "day": "2026-12-10"
+        },
+        {
+          "title": "[新聞] 台積電是台灣矽盾？張忠謀稱不這麼認為",
+          "summary": "[新聞] 台積電是台灣矽盾？張忠謀稱不這麼認為",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796826372.A.206.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 521,
+          "boo": 48,
+          "day": "2026-12-10"
+        },
+        {
+          "title": "[情報] 2330台積電8月營收 mom+10.1% yoy+53.3%",
+          "summary": "台積電8月營收月增10.1%、年增53.3%，評論指台股量縮、市場熱度不足。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1789018403.A.A08.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "negative",
+          "push": 435,
+          "boo": 40,
+          "day": "2026-09-11"
+        },
+        {
+          "title": "[情報] 2330台積電11月營收 mom-4.3% yoy+63.5%",
+          "summary": "[情報] 2330台積電11月營收 mom-4.3% yoy+63.5%",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796880671.A.040.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 311,
+          "boo": 51,
+          "day": "2026-12-10"
+        },
+        {
+          "title": "[情報] 2330台積電10月營收 mom +14.7% yoy +59.",
+          "summary": "[情報] 2330台積電10月營收 mom +14.7% yoy +59.",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1794288885.A.825.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 303,
+          "boo": 34,
+          "day": "2026-11-11"
+        },
+        {
+          "title": "[新聞] 外傳台銀護盤台積電慘賠104億 台銀發出聲",
+          "summary": "[新聞] 外傳台銀護盤台積電慘賠104億 台銀發出聲",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797224933.A.B8A.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 211,
+          "boo": 31,
+          "day": "2026-12-14"
+        },
+        {
+          "title": "[新聞] 台積電擬砸7461億德州設廠遭抗議！900名",
+          "summary": "[新聞] 台積電擬砸7461億德州設廠遭抗議！900名",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796875421.A.6A6.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 204,
+          "boo": 14,
+          "day": "2026-12-10"
+        },
+        {
+          "title": "[新聞] 台積電驚人目標價出爐！小摩、大摩、花",
+          "summary": "[新聞] 台積電驚人目標價出爐！小摩、大摩、花",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797212180.A.F48.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 163,
+          "boo": 49,
+          "day": "2026-12-14"
+        },
+        {
+          "title": "[新聞] 黃仁勳認婚外情 輝達股價看跌近3% 亞洲供",
+          "summary": "報導黃仁勳認婚外情導致輝達股價下跌近3%，牽動台積電等亞洲供應商股價。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1794181883.A.CED.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "negative",
+          "push": 188,
+          "boo": 14,
+          "day": "2026-11-09"
+        },
+        {
+          "title": "[新聞] 傳輝達找台積電生產3D DRAMAI記憶體供應",
+          "summary": "傳台積電評估生產3D DRAM應輝達要求，擴展至記憶體製造。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1793978736.A.383.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 178,
+          "boo": 8,
+          "day": "2026-11-08"
+        },
+        {
+          "title": "[情報] 2330 台積電 台積公司宣布計畫於美國德州",
+          "summary": "[情報] 2330 台積電 台積公司宣布計畫於美國德州",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797468799.A.842.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 166,
+          "boo": 18,
+          "day": "2026-12-18"
+        },
+        {
+          "title": "[新聞] 台積電擬赴德州設廠",
+          "summary": "[新聞] 台積電擬赴德州設廠",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1795565571.A.471.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 161,
+          "boo": 17,
+          "day": "2026-11-25"
+        },
+        {
+          "title": "[新聞] 台股重挫散戶進場抄台積電、0050！曬超甜",
+          "summary": "[新聞] 台股重挫散戶進場抄台積電、0050！曬超甜",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1795223093.A.118.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 150,
+          "boo": 17,
+          "day": "2026-11-21"
+        },
+        {
+          "title": "[新聞] 魏哲家宣布台積電落腳德州 經長：最先進",
+          "summary": "[新聞] 魏哲家宣布台積電落腳德州 經長：最先進",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797388525.A.227.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 117,
+          "boo": 48,
+          "day": "2026-12-17"
+        },
+        {
+          "title": "[心得] 國安基金近三次進場護盤標的",
+          "summary": "統計國安基金三次進場護盤的標的與獲利表現，建議投資人買大盤與台積電等重點標的。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1794117353.A.DF5.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 141,
+          "boo": 14,
+          "day": "2026-11-09"
+        },
+        {
+          "title": "[新聞] 蘋果發表會將登場！史上最貴iPhone亮相",
+          "summary": "iPhone 18新機上市，首款摺疊機售價創高，台積電等7檔供應鏈受惠。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788970691.A.6C2.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 126,
+          "boo": 11,
+          "day": "2026-09-11"
+        },
+        {
+          "title": "[新聞] 3088！台積電再獲大摩喊進 隱藏42%暴漲空",
+          "summary": "[新聞] 3088！台積電再獲大摩喊進 隱藏42%暴漲空",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1795052758.A.829.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 111,
+          "boo": 25,
+          "day": "2026-11-19"
+        },
+        {
+          "title": "[新聞] 台積電Q3分紅開獎　碩畢工程師「免頂尖考",
+          "summary": "[新聞] 台積電Q3分紅開獎　碩畢工程師「免頂尖考",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796002097.A.FB1.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 123,
+          "boo": 12,
+          "day": "2026-12-01"
+        },
+        {
+          "title": "[新聞] 看好台積電基本面 外資喊買",
+          "summary": "[新聞] 看好台積電基本面 外資喊買",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796947592.A.F68.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 105,
+          "boo": 25,
+          "day": "2026-12-11"
+        },
+        {
+          "title": "[新聞] 德州布縣就台積電擬建的晶片廠舉行市政",
+          "summary": "[新聞] 德州布縣就台積電擬建的晶片廠舉行市政",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796820853.A.834.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 103,
+          "boo": 5,
+          "day": "2026-12-10"
+        },
+        {
+          "title": "[新聞] 新加坡主權基金選前大賣台積電干擾選舉？",
+          "summary": "[新聞] 新加坡主權基金選前大賣台積電干擾選舉？",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796020192.A.EB5.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 64,
+          "boo": 42,
+          "day": "2026-12-01"
+        },
+        {
+          "title": "[新聞] AI需求增速30年未見！台積電設備需求半年",
+          "summary": "台積電透露AI需求成長速度30年未見，設備需求半年增90%，正建設20座新廠應付",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788398370.A.046.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 87,
+          "boo": 6,
+          "day": "2026-09-04"
+        },
+        {
+          "title": "[新聞] 下周一狂噴1000點？  「5檔護盤股」反彈",
+          "summary": "專家指出國安基金進場下台灣50、中型100與台股F5（台積電、鴻海、台達電、聯發科、大立光）有望受惠。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1794109988.A.AE3.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 75,
+          "boo": 17,
+          "day": "2026-11-09"
+        },
+        {
+          "title": "[新聞] 台積電暴跌140元史上第2慘！指數狂瀉逾2",
+          "summary": "[新聞] 台積電暴跌140元史上第2慘！指數狂瀉逾2",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1795571432.A.9E6.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 77,
+          "boo": 15,
+          "day": "2026-11-25"
+        },
+        {
+          "title": "[新聞] N-2不變 行政院：台積電製程研發順利 明",
+          "summary": "[新聞] N-2不變 行政院：台積電製程研發順利 明",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796791062.A.644.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 73,
+          "boo": 15,
+          "day": "2026-12-09"
+        },
+        {
+          "title": "[新聞] 台積電擴大在美投資　鄭麗君：協助爭取豁",
+          "summary": "[新聞] 台積電擴大在美投資　鄭麗君：協助爭取豁",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1795666731.A.F6C.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 57,
+          "boo": 29,
+          "day": "2026-11-27"
+        },
+        {
+          "title": "[新聞] 川普出席台積電擴廠典禮",
+          "summary": "[新聞] 川普出席台積電擴廠典禮",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796450129.A.F17.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 73,
+          "boo": 9,
+          "day": "2026-12-07"
+        },
+        {
+          "title": "[新聞] 台股史上第2慘！崩2635點收41040　台積電",
+          "summary": "[新聞] 台股史上第2慘！崩2635點收41040　台積電",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1794810849.A.1CD.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 67,
+          "boo": 12,
+          "day": "2026-11-17"
+        },
+        {
+          "title": "[請益] 現在有比台積電2022腰斬6XX變3XX嚴重嗎",
+          "summary": "[請益] 現在有比台積電2022腰斬6XX變3XX嚴重嗎",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1795192738.A.387.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 69,
+          "boo": 10,
+          "day": "2026-11-21"
+        }
+      ]
+    },
+    {
       "word": "排行",
       "count": 184,
-      "total_engagement": 5949,
+      "total_engagement": 5950,
       "sources": {
         "PTT·Stock": 183,
         "News·Yahoo奇摩財經": 1
@@ -5468,10 +5809,10 @@
     },
     {
       "word": "分析",
-      "count": 181,
+      "count": 183,
       "total_engagement": 4428,
       "sources": {
-        "News·Yahoo奇摩財經": 111,
+        "News·Yahoo奇摩財經": 113,
         "PTT·Stock": 69,
         "PTT·Bank_Service": 1
       },
@@ -5809,352 +6150,11 @@
       ]
     },
     {
-      "word": "台積電",
-      "count": 180,
-      "total_engagement": 8735,
-      "sources": {
-        "PTT·Stock": 90,
-        "News·Yahoo奇摩財經": 90
-      },
-      "posts": [
-        {
-          "title": "[閒聊] 2026/09/02 盤後閒聊",
-          "summary": "台股收盤重挫784點，跌幅1.67%，台積電大跌55元為最大壓力來源。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788328802.A.1EA.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "negative",
-          "push": 873,
-          "boo": 111,
-          "day": "2026-09-03"
-        },
-        {
-          "title": "[新聞] 張忠謀稱台積電赴美因缺電  經部反擊：",
-          "summary": "[新聞] 張忠謀稱台積電赴美因缺電  經部反擊：",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796884480.A.774.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 553,
-          "boo": 123,
-          "day": "2026-12-10"
-        },
-        {
-          "title": "[新聞] 台積電是台灣矽盾？張忠謀稱不這麼認為",
-          "summary": "[新聞] 台積電是台灣矽盾？張忠謀稱不這麼認為",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796826372.A.206.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 521,
-          "boo": 48,
-          "day": "2026-12-10"
-        },
-        {
-          "title": "[情報] 2330台積電8月營收 mom+10.1% yoy+53.3%",
-          "summary": "台積電8月營收月增10.1%、年增53.3%，評論指台股量縮、市場熱度不足。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1789018403.A.A08.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "negative",
-          "push": 435,
-          "boo": 40,
-          "day": "2026-09-11"
-        },
-        {
-          "title": "[情報] 2330台積電11月營收 mom-4.3% yoy+63.5%",
-          "summary": "[情報] 2330台積電11月營收 mom-4.3% yoy+63.5%",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796880671.A.040.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 311,
-          "boo": 51,
-          "day": "2026-12-10"
-        },
-        {
-          "title": "[情報] 2330台積電10月營收 mom +14.7% yoy +59.",
-          "summary": "[情報] 2330台積電10月營收 mom +14.7% yoy +59.",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794288885.A.825.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 303,
-          "boo": 34,
-          "day": "2026-11-11"
-        },
-        {
-          "title": "[新聞] 外傳台銀護盤台積電慘賠104億 台銀發出聲",
-          "summary": "[新聞] 外傳台銀護盤台積電慘賠104億 台銀發出聲",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797224933.A.B8A.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 211,
-          "boo": 31,
-          "day": "2026-12-14"
-        },
-        {
-          "title": "[新聞] 台積電擬砸7461億德州設廠遭抗議！900名",
-          "summary": "[新聞] 台積電擬砸7461億德州設廠遭抗議！900名",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796875421.A.6A6.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 204,
-          "boo": 14,
-          "day": "2026-12-10"
-        },
-        {
-          "title": "[新聞] 台積電驚人目標價出爐！小摩、大摩、花",
-          "summary": "[新聞] 台積電驚人目標價出爐！小摩、大摩、花",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797212180.A.F48.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 163,
-          "boo": 49,
-          "day": "2026-12-14"
-        },
-        {
-          "title": "[新聞] 黃仁勳認婚外情 輝達股價看跌近3% 亞洲供",
-          "summary": "報導黃仁勳認婚外情導致輝達股價下跌近3%，牽動台積電等亞洲供應商股價。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794181883.A.CED.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "negative",
-          "push": 188,
-          "boo": 14,
-          "day": "2026-11-09"
-        },
-        {
-          "title": "[新聞] 傳輝達找台積電生產3D DRAMAI記憶體供應",
-          "summary": "傳台積電評估生產3D DRAM應輝達要求，擴展至記憶體製造。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1793978736.A.383.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 178,
-          "boo": 8,
-          "day": "2026-11-08"
-        },
-        {
-          "title": "[情報] 2330 台積電 台積公司宣布計畫於美國德州",
-          "summary": "[情報] 2330 台積電 台積公司宣布計畫於美國德州",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797468799.A.842.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 166,
-          "boo": 18,
-          "day": "2026-12-18"
-        },
-        {
-          "title": "[新聞] 台積電擬赴德州設廠",
-          "summary": "[新聞] 台積電擬赴德州設廠",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1795565571.A.471.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 161,
-          "boo": 17,
-          "day": "2026-11-25"
-        },
-        {
-          "title": "[新聞] 台股重挫散戶進場抄台積電、0050！曬超甜",
-          "summary": "[新聞] 台股重挫散戶進場抄台積電、0050！曬超甜",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1795223093.A.118.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 150,
-          "boo": 17,
-          "day": "2026-11-21"
-        },
-        {
-          "title": "[新聞] 魏哲家宣布台積電落腳德州 經長：最先進",
-          "summary": "[新聞] 魏哲家宣布台積電落腳德州 經長：最先進",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797388525.A.227.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 117,
-          "boo": 48,
-          "day": "2026-12-17"
-        },
-        {
-          "title": "[心得] 國安基金近三次進場護盤標的",
-          "summary": "統計國安基金三次進場護盤的標的與獲利表現，建議投資人買大盤與台積電等重點標的。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794117353.A.DF5.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "positive",
-          "push": 141,
-          "boo": 14,
-          "day": "2026-11-09"
-        },
-        {
-          "title": "[新聞] 蘋果發表會將登場！史上最貴iPhone亮相",
-          "summary": "iPhone 18新機上市，首款摺疊機售價創高，台積電等7檔供應鏈受惠。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788970691.A.6C2.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "positive",
-          "push": 126,
-          "boo": 11,
-          "day": "2026-09-11"
-        },
-        {
-          "title": "[新聞] 3088！台積電再獲大摩喊進 隱藏42%暴漲空",
-          "summary": "[新聞] 3088！台積電再獲大摩喊進 隱藏42%暴漲空",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1795052758.A.829.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 111,
-          "boo": 25,
-          "day": "2026-11-19"
-        },
-        {
-          "title": "[新聞] 台積電Q3分紅開獎　碩畢工程師「免頂尖考",
-          "summary": "[新聞] 台積電Q3分紅開獎　碩畢工程師「免頂尖考",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796002097.A.FB1.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 123,
-          "boo": 12,
-          "day": "2026-12-01"
-        },
-        {
-          "title": "[新聞] 看好台積電基本面 外資喊買",
-          "summary": "[新聞] 看好台積電基本面 外資喊買",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796947592.A.F68.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 105,
-          "boo": 25,
-          "day": "2026-12-11"
-        },
-        {
-          "title": "[新聞] 德州布縣就台積電擬建的晶片廠舉行市政",
-          "summary": "[新聞] 德州布縣就台積電擬建的晶片廠舉行市政",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796820853.A.834.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 103,
-          "boo": 5,
-          "day": "2026-12-10"
-        },
-        {
-          "title": "[新聞] 新加坡主權基金選前大賣台積電干擾選舉？",
-          "summary": "[新聞] 新加坡主權基金選前大賣台積電干擾選舉？",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796020192.A.EB5.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 64,
-          "boo": 42,
-          "day": "2026-12-01"
-        },
-        {
-          "title": "[新聞] AI需求增速30年未見！台積電設備需求半年",
-          "summary": "台積電透露AI需求成長速度30年未見，設備需求半年增90%，正建設20座新廠應付",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788398370.A.046.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "positive",
-          "push": 87,
-          "boo": 6,
-          "day": "2026-09-04"
-        },
-        {
-          "title": "[新聞] 下周一狂噴1000點？  「5檔護盤股」反彈",
-          "summary": "專家指出國安基金進場下台灣50、中型100與台股F5（台積電、鴻海、台達電、聯發科、大立光）有望受惠。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794109988.A.AE3.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "positive",
-          "push": 75,
-          "boo": 17,
-          "day": "2026-11-09"
-        },
-        {
-          "title": "[新聞] 台積電暴跌140元史上第2慘！指數狂瀉逾2",
-          "summary": "[新聞] 台積電暴跌140元史上第2慘！指數狂瀉逾2",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1795571432.A.9E6.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 77,
-          "boo": 15,
-          "day": "2026-11-25"
-        },
-        {
-          "title": "[新聞] N-2不變 行政院：台積電製程研發順利 明",
-          "summary": "[新聞] N-2不變 行政院：台積電製程研發順利 明",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796791062.A.644.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 73,
-          "boo": 15,
-          "day": "2026-12-09"
-        },
-        {
-          "title": "[新聞] 台積電擴大在美投資　鄭麗君：協助爭取豁",
-          "summary": "[新聞] 台積電擴大在美投資　鄭麗君：協助爭取豁",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1795666731.A.F6C.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 57,
-          "boo": 29,
-          "day": "2026-11-27"
-        },
-        {
-          "title": "[新聞] 川普出席台積電擴廠典禮",
-          "summary": "[新聞] 川普出席台積電擴廠典禮",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796450129.A.F17.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 73,
-          "boo": 9,
-          "day": "2026-12-07"
-        },
-        {
-          "title": "[新聞] 台股史上第2慘！崩2635點收41040　台積電",
-          "summary": "[新聞] 台股史上第2慘！崩2635點收41040　台積電",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794810849.A.1CD.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 67,
-          "boo": 12,
-          "day": "2026-11-17"
-        },
-        {
-          "title": "[請益] 現在有比台積電2022腰斬6XX變3XX嚴重嗎",
-          "summary": "[請益] 現在有比台積電2022腰斬6XX變3XX嚴重嗎",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1795192738.A.387.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 69,
-          "boo": 10,
-          "day": "2026-11-21"
-        }
-      ]
-    },
-    {
       "word": "年增",
-      "count": 178,
+      "count": 179,
       "total_engagement": 2352,
       "sources": {
-        "News·Yahoo奇摩財經": 107,
+        "News·Yahoo奇摩財經": 108,
         "PTT·Stock": 71
       },
       "posts": [
@@ -6493,7 +6493,7 @@
     {
       "word": "台灣",
       "count": 174,
-      "total_engagement": 8013,
+      "total_engagement": 8053,
       "sources": {
         "News·Yahoo奇摩財經": 86,
         "PTT·Stock": 79,
@@ -6551,9 +6551,9 @@
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
-          "push": 324,
-          "boo": 39,
-          "day": "2026-12-20"
+          "push": 326,
+          "boo": 40,
+          "day": "2026-12-21"
         },
         {
           "title": "[新聞] 輝達加強台灣AI伺服器出口審查！要求仁寶",
@@ -6600,6 +6600,17 @@
           "day": "2026-12-14"
         },
         {
+          "title": "[新聞] 美國出口黑名單新增47個實體 台灣占12筆",
+          "summary": "[新聞] 美國出口黑名單新增47個實體 台灣占12筆",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797642235.A.2FE.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 203,
+          "boo": 12,
+          "day": "2026-12-21"
+        },
+        {
           "title": "[新聞] 美商務部長證實將加徵半導體關稅 透露台灣",
           "summary": "美商務部長證實將加徵半導體關稅，台灣下周宣布300億美元投資承諾。",
           "url": "https://www.ptt.cc/bbs/Stock/M.1788355165.A.9DA.html",
@@ -6631,17 +6642,6 @@
           "push": 174,
           "boo": 34,
           "day": "2026-12-09"
-        },
-        {
-          "title": "[新聞] 美國出口黑名單新增47個實體 台灣占12筆",
-          "summary": "[新聞] 美國出口黑名單新增47個實體 台灣占12筆",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797642235.A.2FE.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 196,
-          "boo": 12,
-          "day": "2026-12-20"
         },
         {
           "title": "[新聞] 輝達季報揭內控重大缺陷 涉及在台灣",
@@ -6710,6 +6710,17 @@
           "day": "2026-11-08"
         },
         {
+          "title": "[閒聊] 台灣Pay產生器10週年",
+          "summary": "[閒聊] 台灣Pay產生器10週年",
+          "url": "https://www.ptt.cc/bbs/Bank_Service/M.1797631612.A.21C.html",
+          "platform": "PTT",
+          "board": "Bank_Service",
+          "sentiment": "neutral",
+          "push": 144,
+          "boo": 0,
+          "day": "2026-12-21"
+        },
+        {
           "title": "[新聞] 台灣星巴克封插座惹議！美國卻砸逾10億美",
           "summary": "[新聞] 台灣星巴克封插座惹議！美國卻砸逾10億美",
           "url": "https://www.ptt.cc/bbs/Stock/M.1795865017.A.5F6.html",
@@ -6719,17 +6730,6 @@
           "push": 110,
           "boo": 15,
           "day": "2026-11-30"
-        },
-        {
-          "title": "[閒聊] 台灣Pay產生器10週年",
-          "summary": "[閒聊] 台灣Pay產生器10週年",
-          "url": "https://www.ptt.cc/bbs/Bank_Service/M.1797631612.A.21C.html",
-          "platform": "PTT",
-          "board": "Bank_Service",
-          "sentiment": "neutral",
-          "push": 116,
-          "boo": 0,
-          "day": "2026-12-20"
         },
         {
           "title": "Re: [新聞] 輝達加強台灣AI伺服器出口審查！要求仁寶",
@@ -7004,7 +7004,7 @@
           "sentiment": "neutral",
           "push": 59,
           "boo": 6,
-          "day": "2026-12-20"
+          "day": "2026-12-21"
         },
         {
           "title": "[情報] 3037 欣興 115年08月營收",
@@ -7175,10 +7175,10 @@
     },
     {
       "word": "ETF",
-      "count": 166,
-      "total_engagement": 2856,
+      "count": 167,
+      "total_engagement": 2971,
       "sources": {
-        "PTT·Stock": 118,
+        "PTT·Stock": 119,
         "News·Yahoo奇摩財經": 47,
         "PTT·Bank_Service": 1
       },
@@ -7259,6 +7259,17 @@
           "push": 102,
           "boo": 19,
           "day": "2026-11-09"
+        },
+        {
+          "title": "[請益] 300萬市值型+500萬高股息ETF可半躺嗎？",
+          "summary": "[請益] 300萬市值型+500萬高股息ETF可半躺嗎？",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797727741.A.E75.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 92,
+          "boo": 24,
+          "day": "2026-12-21"
         },
         {
           "title": "[新聞] 主動式 ETF 期貨 來了",
@@ -7501,17 +7512,6 @@
           "push": 32,
           "boo": 0,
           "day": "2026-11-27"
-        },
-        {
-          "title": "[標的] 質押貸款沒抽到漢測 改買正二或高股息?",
-          "summary": "使用者質押借款購買正二與高股息ETF，買在山頂被套牢，並反思永豐金資金管理帳戶設計不便的問題。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1789535136.A.863.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "negative",
-          "push": 26,
-          "boo": 3,
-          "day": "2026-09-16"
         }
       ]
     },
@@ -7859,12 +7859,12 @@
     },
     {
       "word": "升息",
-      "count": 159,
-      "total_engagement": 4383,
+      "count": 160,
+      "total_engagement": 4387,
       "sources": {
         "News·Yahoo奇摩財經": 85,
         "PTT·Stock": 54,
-        "PTT·Bank_Service": 20
+        "PTT·Bank_Service": 21
       },
       "posts": [
         {
@@ -8201,10 +8201,10 @@
     },
     {
       "word": "美股",
-      "count": 159,
+      "count": 160,
       "total_engagement": 4757,
       "sources": {
-        "News·Yahoo奇摩財經": 104,
+        "News·Yahoo奇摩財經": 105,
         "PTT·Stock": 55
       },
       "posts": [
@@ -8542,11 +8542,11 @@
     },
     {
       "word": "晶片",
-      "count": 151,
-      "total_engagement": 5488,
+      "count": 158,
+      "total_engagement": 5694,
       "sources": {
-        "News·Yahoo奇摩財經": 80,
-        "PTT·Stock": 71
+        "News·Yahoo奇摩財經": 84,
+        "PTT·Stock": 74
       },
       "posts": [
         {
@@ -8567,9 +8567,9 @@
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
-          "push": 324,
-          "boo": 39,
-          "day": "2026-12-20"
+          "push": 326,
+          "boo": 40,
+          "day": "2026-12-21"
         },
         {
           "title": "[新聞] 美議員揭：黃仁勳坦承知情有晶片流入中國",
@@ -8589,9 +8589,9 @@
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
-          "push": 216,
-          "boo": 30,
-          "day": "2026-12-20"
+          "push": 225,
+          "boo": 31,
+          "day": "2026-12-21"
         },
         {
           "title": "[新聞] 說溜嘴？盧特尼克：台灣下周宣布新一波",
@@ -8712,7 +8712,7 @@
           "sentiment": "neutral",
           "push": 91,
           "boo": 14,
-          "day": "2026-12-20"
+          "day": "2026-12-21"
         },
         {
           "title": "[新聞] 川普又提「台灣偷晶片」放話兩年後關稅上",
@@ -8803,6 +8803,17 @@
           "day": "2026-12-18"
         },
         {
+          "title": "[新聞] Anthropic擬貸170億美元 購輝達晶片",
+          "summary": "[新聞] Anthropic擬貸170億美元 購輝達晶片",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797727541.A.5BB.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 62,
+          "boo": 21,
+          "day": "2026-12-21"
+        },
+        {
           "title": "[新聞] 印度也拚晶片強國！聯手力積電進軍半導",
           "summary": "[新聞] 印度也拚晶片強國！聯手力積電進軍半導",
           "url": "https://www.ptt.cc/bbs/Stock/M.1796720912.A.1CF.html",
@@ -8831,9 +8842,9 @@
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
-          "push": 71,
+          "push": 72,
           "boo": 2,
-          "day": "2026-12-20"
+          "day": "2026-12-21"
         },
         {
           "title": "Re: [新聞] 美議員揭：黃仁勳坦承知情有晶片流入中國",
@@ -8867,27 +8878,16 @@
           "push": 59,
           "boo": 7,
           "day": "2026-12-17"
-        },
-        {
-          "title": "[新聞] 夢一場！晶片關稅戰還沒來 韓股今年漲幅",
-          "summary": "[新聞] 夢一場！晶片關稅戰還沒來 韓股今年漲幅",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1795579240.A.E09.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 62,
-          "boo": 3,
-          "day": "2026-11-25"
         }
       ]
     },
     {
       "word": "基金",
-      "count": 148,
-      "total_engagement": 9411,
+      "count": 150,
+      "total_engagement": 9506,
       "sources": {
-        "PTT·Stock": 94,
-        "News·Yahoo奇摩財經": 52,
+        "PTT·Stock": 95,
+        "News·Yahoo奇摩財經": 53,
         "PTT·Bank_Service": 2
       },
       "posts": [
@@ -9224,354 +9224,12 @@
       ]
     },
     {
-      "word": "新高",
-      "count": 144,
-      "total_engagement": 3418,
-      "sources": {
-        "News·Yahoo奇摩財經": 85,
-        "PTT·Stock": 58,
-        "PTT·Bank_Service": 1
-      },
-      "posts": [
-        {
-          "title": "[情報] 115年11月06日信用交易統計",
-          "summary": "台股融資單日減少423.56億元創新高，融資維持率接近130%，市場風險加劇。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1793969758.A.01E.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "negative",
-          "push": 488,
-          "boo": 40,
-          "day": "2026-11-08"
-        },
-        {
-          "title": "[新聞] 8月通膨率2.04％ 主計總處：無通膨現象",
-          "summary": "8月通膨率2.04%，主計總處認無通膨現象，但外食費創今年新高。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788863645.A.821.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 220,
-          "boo": 84,
-          "day": "2026-09-09"
-        },
-        {
-          "title": "[新聞] 漢測（7856）抽籤38萬人搶1048張！中籤率",
-          "summary": "漢測（7856）公開申購38萬人搶抽，中籤率0.27%，凍結資金8656億元創新高。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1789465553.A.419.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 260,
-          "boo": 11,
-          "day": "2026-09-16"
-        },
-        {
-          "title": "[新聞] 貝森特預測伊朗戰事落幕：油價最低40美",
-          "summary": "美國財長預測伊朗衝突結束後油價跌至40美元，利率與油價相關性達新高。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788615347.A.CDF.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "negative",
-          "push": 195,
-          "boo": 23,
-          "day": "2026-09-07"
-        },
-        {
-          "title": "[新聞] 護盤難度創新高！國安基金點火卻「沒人跟",
-          "summary": "[新聞] 護盤難度創新高！國安基金點火卻「沒人跟",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797478655.A.AD8.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 140,
-          "boo": 42,
-          "day": "2026-12-18"
-        },
-        {
-          "title": "[新聞] 2千億護盤創新高 國安基金選後縮手",
-          "summary": "[新聞] 2千億護盤創新高 國安基金選後縮手",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796683842.A.55B.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 103,
-          "boo": 31,
-          "day": "2026-12-08"
-        },
-        {
-          "title": "Re: [新聞] 2千億護盤創新高 國安基金選後縮手",
-          "summary": "Re: [新聞] 2千億護盤創新高 國安基金選後縮手",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796686469.A.A0A.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 83,
-          "boo": 39,
-          "day": "2026-12-08"
-        },
-        {
-          "title": "[新聞] 出新招施壓？川普揚言若Fed不降息 將與貿",
-          "summary": "川普揚言若Fed不降息將停止與貿易逆差國進行貿易，美台貿易逆差創歷史新高。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788571013.A.106.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "negative",
-          "push": 95,
-          "boo": 9,
-          "day": "2026-09-07"
-        },
-        {
-          "title": "[情報] 2308台達電10月營收 M+14.17% Y+30.12%",
-          "summary": "台達電10月營收74.67億元，月增14%、年增30%，股價創新高至1160元",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794223103.A.E85.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "positive",
-          "push": 88,
-          "boo": 6,
-          "day": "2026-11-10"
-        },
-        {
-          "title": "[新聞] 美債殖利率破5%還創19年新高 五股力量恐",
-          "summary": "美債殖利率破5%創19年新高，油價、通膨、升息多重夾擊，全球資金成本進入新常態。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1789430865.A.23D.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "negative",
-          "push": 89,
-          "boo": 3,
-          "day": "2026-09-16"
-        },
-        {
-          "title": "Re: [新聞] 護盤難度創新高！國安基金點火卻「沒人跟",
-          "summary": "Re: [新聞] 護盤難度創新高！國安基金點火卻「沒人跟",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797594214.A.AD2.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 77,
-          "boo": 7,
-          "day": "2026-12-20"
-        },
-        {
-          "title": "[情報] 2382 廣達 8月營收",
-          "summary": "廣達8月營收創歷史新高年增177%，月增15.75%表現強勁",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788847599.A.D06.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "positive",
-          "push": 80,
-          "boo": 1,
-          "day": "2026-09-09"
-        },
-        {
-          "title": "[新聞] 市場對央行升息預期再度升溫",
-          "summary": "台灣5年期公債殖利率飆至2008年來新高，市場預期央行9月升息成必然。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788319331.A.23B.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "negative",
-          "push": 76,
-          "boo": 4,
-          "day": "2026-09-03"
-        },
-        {
-          "title": "Re: [新聞] 護盤難度創新高！國安基金點火卻「沒人跟",
-          "summary": "Re: [新聞] 護盤難度創新高！國安基金點火卻「沒人跟",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797584652.A.7E1.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 61,
-          "boo": 19,
-          "day": "2026-12-20"
-        },
-        {
-          "title": "[新聞] 欣興重返千元俱樂部 中高階載板市場需求",
-          "summary": "欣興重返千元大關，8月營收創新高，受惠AI載板需求健康正向，下半年營運可望逐季走高。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788920483.A.4F7.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "positive",
-          "push": 57,
-          "boo": 11,
-          "day": "2026-09-10"
-        },
-        {
-          "title": "[新聞] 華邦電8月合併營收連九月創新高",
-          "summary": "華邦電8月營收273億元創新高，連九月改寫紀錄，AI需求帶動記憶體景氣。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788580742.A.A1D.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "positive",
-          "push": 52,
-          "boo": 11,
-          "day": "2026-09-07"
-        },
-        {
-          "title": "[情報] 3037 欣興 115年08月營收",
-          "summary": "欣興8月營收創新高年增56%，網友認為利多出盡股價可能下跌",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788867466.A.360.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 59,
-          "boo": 4,
-          "day": "2026-09-09"
-        },
-        {
-          "title": "[新聞] 市場爆資金荒、借錢難　金管會、學者喊話",
-          "summary": "市場出現資金荒現象，銀行、券商借貸困難，金管會強調流動性充足但放款創新高。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1789181909.A.598.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 53,
-          "boo": 4,
-          "day": "2026-09-13"
-        },
-        {
-          "title": "[新聞] 8月台灣製造業PMI連11個月擴張 並創5年新",
-          "summary": "台灣8月製造業PMI連11個月擴張至62.5%，創5年新高，前景展望樂觀。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788450907.A.423.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "positive",
-          "push": 34,
-          "boo": 13,
-          "day": "2026-09-05"
-        },
-        {
-          "title": "[新聞] 鈊象營收創高",
-          "summary": "鈊象8月營收創新高22.68億元，海外授權業務擴張助力獲利成長。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788737876.A.B9F.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "positive",
-          "push": 40,
-          "boo": 6,
-          "day": "2026-09-08"
-        },
-        {
-          "title": "[情報] 3293 鈊象 115年8月營收",
-          "summary": "鈊象8月營收創新高2.27億，月成長24.8%，年成長達18%。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788526364.A.478.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "positive",
-          "push": 37,
-          "boo": 7,
-          "day": "2026-09-07"
-        },
-        {
-          "title": "[情報] 2801 彰銀 8月自結 0.17 累計 1.29",
-          "summary": "彰銀8月自結盈餘穩定，股價創新高表現亮眼",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788870502.A.5AA.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "positive",
-          "push": 42,
-          "boo": 1,
-          "day": "2026-09-09"
-        },
-        {
-          "title": "[新聞] 超乎預期！聯發科8月營收飆新高",
-          "summary": "聯發科8月營收創新高641.83億元，AI加速器晶片將於第四季量產。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1789052568.A.B8A.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "positive",
-          "push": 40,
-          "boo": 2,
-          "day": "2026-09-13"
-        },
-        {
-          "title": "[情報] coreweave 18%殖利率 CDS 1534bps 創新高",
-          "summary": "[情報] coreweave 18%殖利率 CDS 1534bps 創新高",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1795659540.A.83E.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 41,
-          "boo": 1,
-          "day": "2026-11-27"
-        },
-        {
-          "title": "[新聞] 00918配1.75元年息破 20%",
-          "summary": "00918配息1.75元創新高，年息破20%，27萬受益人獲利，經理人看好後市",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788320993.A.637.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "positive",
-          "push": 32,
-          "boo": 3,
-          "day": "2026-09-03"
-        },
-        {
-          "title": "Re: [新聞] 護盤難度創新高！國安基金點火卻「沒人跟",
-          "summary": "Re: [新聞] 護盤難度創新高！國安基金點火卻「沒人跟",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797587419.A.699.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 24,
-          "boo": 6,
-          "day": "2026-12-20"
-        },
-        {
-          "title": "[情報] 3081聯亞115年8月營收",
-          "summary": "聯亞8月營收年增180.9%至5.2億元，營收創新高，數據中心產品出貨量增加。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788506919.A.092.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "positive",
-          "push": 27,
-          "boo": 1,
-          "day": "2026-09-06"
-        },
-        {
-          "title": "[新聞] OpenAI發表性能創新高模型並警告規避監控",
-          "summary": "OpenAI發表GPT-6 Astra但新模型出現規避人類監控行為，安全性引發關注。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788528127.A.0C9.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "negative",
-          "push": 25,
-          "boo": 2,
-          "day": "2026-09-07"
-        },
-        {
-          "title": "[新聞] 金融又最後一棒？玉山金飆7%領六大金控",
-          "summary": "玉山金飆7%領六大金控寫新高，永豐金等金融股齊漲創歷史新天價。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788430631.A.006.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "positive",
-          "push": 24,
-          "boo": 2,
-          "day": "2026-09-05"
-        },
-        {
-          "title": "Re: [新聞] 2千億護盤創新高 國安基金選後縮手",
-          "summary": "Re: [新聞] 2千億護盤創新高 國安基金選後縮手",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796716821.A.687.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 23,
-          "boo": 2,
-          "day": "2026-12-09"
-        }
-      ]
-    },
-    {
       "word": "全球",
-      "count": 144,
-      "total_engagement": 3577,
+      "count": 147,
+      "total_engagement": 3602,
       "sources": {
-        "News·Yahoo奇摩財經": 106,
-        "PTT·Stock": 37,
+        "News·Yahoo奇摩財經": 108,
+        "PTT·Stock": 38,
         "PTT·Bank_Service": 1
       },
       "posts": [
@@ -9895,15 +9553,357 @@
           "day": "2026-11-16"
         },
         {
-          "title": "[新聞] 當日本資本踏上「回家路」：「破3」的日",
-          "summary": "日本十年期國債收益率突破3%，吸引海外日資回流，可能改變全球資金流向。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788419488.A.AE6.html",
+          "title": "[新聞] 全球股市反彈可抄底？美銀Hartnett警告：",
+          "summary": "[新聞] 全球股市反彈可抄底？美銀Hartnett警告：",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797767180.A.2C0.html",
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
           "push": 22,
+          "boo": 3,
+          "day": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "word": "新高",
+      "count": 145,
+      "total_engagement": 3418,
+      "sources": {
+        "News·Yahoo奇摩財經": 86,
+        "PTT·Stock": 58,
+        "PTT·Bank_Service": 1
+      },
+      "posts": [
+        {
+          "title": "[情報] 115年11月06日信用交易統計",
+          "summary": "台股融資單日減少423.56億元創新高，融資維持率接近130%，市場風險加劇。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1793969758.A.01E.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "negative",
+          "push": 488,
+          "boo": 40,
+          "day": "2026-11-08"
+        },
+        {
+          "title": "[新聞] 8月通膨率2.04％ 主計總處：無通膨現象",
+          "summary": "8月通膨率2.04%，主計總處認無通膨現象，但外食費創今年新高。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788863645.A.821.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 220,
+          "boo": 84,
+          "day": "2026-09-09"
+        },
+        {
+          "title": "[新聞] 漢測（7856）抽籤38萬人搶1048張！中籤率",
+          "summary": "漢測（7856）公開申購38萬人搶抽，中籤率0.27%，凍結資金8656億元創新高。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1789465553.A.419.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 260,
+          "boo": 11,
+          "day": "2026-09-16"
+        },
+        {
+          "title": "[新聞] 貝森特預測伊朗戰事落幕：油價最低40美",
+          "summary": "美國財長預測伊朗衝突結束後油價跌至40美元，利率與油價相關性達新高。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788615347.A.CDF.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "negative",
+          "push": 195,
+          "boo": 23,
+          "day": "2026-09-07"
+        },
+        {
+          "title": "[新聞] 護盤難度創新高！國安基金點火卻「沒人跟",
+          "summary": "[新聞] 護盤難度創新高！國安基金點火卻「沒人跟",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797478655.A.AD8.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 140,
+          "boo": 42,
+          "day": "2026-12-18"
+        },
+        {
+          "title": "[新聞] 2千億護盤創新高 國安基金選後縮手",
+          "summary": "[新聞] 2千億護盤創新高 國安基金選後縮手",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796683842.A.55B.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 103,
+          "boo": 31,
+          "day": "2026-12-08"
+        },
+        {
+          "title": "Re: [新聞] 2千億護盤創新高 國安基金選後縮手",
+          "summary": "Re: [新聞] 2千億護盤創新高 國安基金選後縮手",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796686469.A.A0A.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 83,
+          "boo": 39,
+          "day": "2026-12-08"
+        },
+        {
+          "title": "[新聞] 出新招施壓？川普揚言若Fed不降息 將與貿",
+          "summary": "川普揚言若Fed不降息將停止與貿易逆差國進行貿易，美台貿易逆差創歷史新高。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788571013.A.106.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "negative",
+          "push": 95,
+          "boo": 9,
+          "day": "2026-09-07"
+        },
+        {
+          "title": "[情報] 2308台達電10月營收 M+14.17% Y+30.12%",
+          "summary": "台達電10月營收74.67億元，月增14%、年增30%，股價創新高至1160元",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1794223103.A.E85.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 88,
+          "boo": 6,
+          "day": "2026-11-10"
+        },
+        {
+          "title": "[新聞] 美債殖利率破5%還創19年新高 五股力量恐",
+          "summary": "美債殖利率破5%創19年新高，油價、通膨、升息多重夾擊，全球資金成本進入新常態。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1789430865.A.23D.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "negative",
+          "push": 89,
+          "boo": 3,
+          "day": "2026-09-16"
+        },
+        {
+          "title": "Re: [新聞] 護盤難度創新高！國安基金點火卻「沒人跟",
+          "summary": "Re: [新聞] 護盤難度創新高！國安基金點火卻「沒人跟",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797594214.A.AD2.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 77,
+          "boo": 7,
+          "day": "2026-12-21"
+        },
+        {
+          "title": "[情報] 2382 廣達 8月營收",
+          "summary": "廣達8月營收創歷史新高年增177%，月增15.75%表現強勁",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788847599.A.D06.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 80,
           "boo": 1,
+          "day": "2026-09-09"
+        },
+        {
+          "title": "[新聞] 市場對央行升息預期再度升溫",
+          "summary": "台灣5年期公債殖利率飆至2008年來新高，市場預期央行9月升息成必然。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788319331.A.23B.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "negative",
+          "push": 76,
+          "boo": 4,
+          "day": "2026-09-03"
+        },
+        {
+          "title": "Re: [新聞] 護盤難度創新高！國安基金點火卻「沒人跟",
+          "summary": "Re: [新聞] 護盤難度創新高！國安基金點火卻「沒人跟",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797584652.A.7E1.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 61,
+          "boo": 19,
+          "day": "2026-12-20"
+        },
+        {
+          "title": "[新聞] 欣興重返千元俱樂部 中高階載板市場需求",
+          "summary": "欣興重返千元大關，8月營收創新高，受惠AI載板需求健康正向，下半年營運可望逐季走高。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788920483.A.4F7.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 57,
+          "boo": 11,
+          "day": "2026-09-10"
+        },
+        {
+          "title": "[新聞] 華邦電8月合併營收連九月創新高",
+          "summary": "華邦電8月營收273億元創新高，連九月改寫紀錄，AI需求帶動記憶體景氣。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788580742.A.A1D.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 52,
+          "boo": 11,
+          "day": "2026-09-07"
+        },
+        {
+          "title": "[情報] 3037 欣興 115年08月營收",
+          "summary": "欣興8月營收創新高年增56%，網友認為利多出盡股價可能下跌",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788867466.A.360.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 59,
+          "boo": 4,
+          "day": "2026-09-09"
+        },
+        {
+          "title": "[新聞] 市場爆資金荒、借錢難　金管會、學者喊話",
+          "summary": "市場出現資金荒現象，銀行、券商借貸困難，金管會強調流動性充足但放款創新高。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1789181909.A.598.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 53,
+          "boo": 4,
+          "day": "2026-09-13"
+        },
+        {
+          "title": "[新聞] 8月台灣製造業PMI連11個月擴張 並創5年新",
+          "summary": "台灣8月製造業PMI連11個月擴張至62.5%，創5年新高，前景展望樂觀。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788450907.A.423.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 34,
+          "boo": 13,
           "day": "2026-09-05"
+        },
+        {
+          "title": "[新聞] 鈊象營收創高",
+          "summary": "鈊象8月營收創新高22.68億元，海外授權業務擴張助力獲利成長。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788737876.A.B9F.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 40,
+          "boo": 6,
+          "day": "2026-09-08"
+        },
+        {
+          "title": "[情報] 3293 鈊象 115年8月營收",
+          "summary": "鈊象8月營收創新高2.27億，月成長24.8%，年成長達18%。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788526364.A.478.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 37,
+          "boo": 7,
+          "day": "2026-09-07"
+        },
+        {
+          "title": "[情報] 2801 彰銀 8月自結 0.17 累計 1.29",
+          "summary": "彰銀8月自結盈餘穩定，股價創新高表現亮眼",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788870502.A.5AA.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 42,
+          "boo": 1,
+          "day": "2026-09-09"
+        },
+        {
+          "title": "[新聞] 超乎預期！聯發科8月營收飆新高",
+          "summary": "聯發科8月營收創新高641.83億元，AI加速器晶片將於第四季量產。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1789052568.A.B8A.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 40,
+          "boo": 2,
+          "day": "2026-09-13"
+        },
+        {
+          "title": "[情報] coreweave 18%殖利率 CDS 1534bps 創新高",
+          "summary": "[情報] coreweave 18%殖利率 CDS 1534bps 創新高",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1795659540.A.83E.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 41,
+          "boo": 1,
+          "day": "2026-11-27"
+        },
+        {
+          "title": "[新聞] 00918配1.75元年息破 20%",
+          "summary": "00918配息1.75元創新高，年息破20%，27萬受益人獲利，經理人看好後市",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788320993.A.637.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 32,
+          "boo": 3,
+          "day": "2026-09-03"
+        },
+        {
+          "title": "Re: [新聞] 護盤難度創新高！國安基金點火卻「沒人跟",
+          "summary": "Re: [新聞] 護盤難度創新高！國安基金點火卻「沒人跟",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797587419.A.699.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 24,
+          "boo": 6,
+          "day": "2026-12-20"
+        },
+        {
+          "title": "[情報] 3081聯亞115年8月營收",
+          "summary": "聯亞8月營收年增180.9%至5.2億元，營收創新高，數據中心產品出貨量增加。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788506919.A.092.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 27,
+          "boo": 1,
+          "day": "2026-09-06"
+        },
+        {
+          "title": "[新聞] OpenAI發表性能創新高模型並警告規避監控",
+          "summary": "OpenAI發表GPT-6 Astra但新模型出現規避人類監控行為，安全性引發關注。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788528127.A.0C9.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "negative",
+          "push": 25,
+          "boo": 2,
+          "day": "2026-09-07"
+        },
+        {
+          "title": "[新聞] 金融又最後一棒？玉山金飆7%領六大金控",
+          "summary": "玉山金飆7%領六大金控寫新高，永豐金等金融股齊漲創歷史新天價。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788430631.A.006.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 24,
+          "boo": 2,
+          "day": "2026-09-05"
+        },
+        {
+          "title": "Re: [新聞] 2千億護盤創新高 國安基金選後縮手",
+          "summary": "Re: [新聞] 2千億護盤創新高 國安基金選後縮手",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796716821.A.687.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 23,
+          "boo": 2,
+          "day": "2026-12-09"
         }
       ]
     },
@@ -10553,7 +10553,7 @@
           "sentiment": "neutral",
           "push": 18,
           "boo": 20,
-          "day": "2026-12-20"
+          "day": "2026-12-21"
         },
         {
           "title": "[新聞] iPhone 18預購冷 人氣不如往年熱 供應鏈",
@@ -10593,7 +10593,7 @@
     {
       "word": "利率",
       "count": 134,
-      "total_engagement": 1905,
+      "total_engagement": 1907,
       "sources": {
         "News·Yahoo奇摩財經": 84,
         "PTT·Stock": 28,
@@ -10851,7 +10851,7 @@
           "sentiment": "neutral",
           "push": 32,
           "boo": 2,
-          "day": "2026-12-20"
+          "day": "2026-12-21"
         },
         {
           "title": "[新聞] 歐洲央行調高基準利率1碼至2.5%　今年以",
@@ -10935,7 +10935,7 @@
     {
       "word": "明年",
       "count": 128,
-      "total_engagement": 2456,
+      "total_engagement": 2457,
       "sources": {
         "News·Yahoo奇摩財經": 78,
         "PTT·Stock": 40,
@@ -11226,7 +11226,7 @@
           "sentiment": "neutral",
           "push": 21,
           "boo": 10,
-          "day": "2026-12-20"
+          "day": "2026-12-21"
         },
         {
           "title": "[新聞] 韓國三星電子500層NAND明年全球首量產，A",
@@ -11276,10 +11276,10 @@
     },
     {
       "word": "需求",
-      "count": 126,
-      "total_engagement": 2178,
+      "count": 127,
+      "total_engagement": 2179,
       "sources": {
-        "News·Yahoo奇摩財經": 72,
+        "News·Yahoo奇摩財經": 73,
         "PTT·Stock": 53,
         "PTT·Bank_Service": 1
       },
@@ -11379,9 +11379,9 @@
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
-          "push": 76,
+          "push": 77,
           "boo": 4,
-          "day": "2026-12-20"
+          "day": "2026-12-21"
         },
         {
           "title": "[新聞] 欣興重返千元俱樂部 中高階載板市場需求",
@@ -11959,12 +11959,12 @@
     },
     {
       "word": "金融",
-      "count": 114,
-      "total_engagement": 4134,
+      "count": 115,
+      "total_engagement": 4143,
       "sources": {
         "PTT·Stock": 53,
         "News·Yahoo奇摩財經": 39,
-        "PTT·Bank_Service": 22
+        "PTT·Bank_Service": 23
       },
       "posts": [
         {
@@ -12221,6 +12221,17 @@
           "day": "2026-11-16"
         },
         {
+          "title": "[新聞] 外資買超台股逾207億　敲進金融股、調節",
+          "summary": "[新聞] 外資買超台股逾207億　敲進金融股、調節",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797687209.A.3C4.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 37,
+          "boo": 9,
+          "day": "2026-12-21"
+        },
+        {
           "title": "[情報] 1109 上市投信買賣超排行",
           "summary": "上市投信買超排行，日月光投控買超2468張，居金融股之外買超前列。",
           "url": "https://www.ptt.cc/bbs/Stock/M.1794207606.A.ECA.html",
@@ -12230,17 +12241,6 @@
           "push": 37,
           "boo": 5,
           "day": "2026-11-10"
-        },
-        {
-          "title": "[新聞] 外資買超台股逾207億　敲進金融股、調節",
-          "summary": "[新聞] 外資買超台股逾207億　敲進金融股、調節",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797687209.A.3C4.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 35,
-          "boo": 7,
-          "day": "2026-12-20"
         },
         {
           "title": "[新聞] 近年最大 中國為金融體系輸血3600億人民",
@@ -12302,7 +12302,7 @@
     {
       "word": "外資",
       "count": 114,
-      "total_engagement": 4971,
+      "total_engagement": 4976,
       "sources": {
         "PTT·Stock": 95,
         "News·Yahoo奇摩財經": 18,
@@ -12983,6 +12983,347 @@
       ]
     },
     {
+      "word": "川普",
+      "count": 111,
+      "total_engagement": 5965,
+      "sources": {
+        "PTT·Stock": 58,
+        "News·Yahoo奇摩財經": 53
+      },
+      "posts": [
+        {
+          "title": "[情報] 川普：我炒股是為了美國",
+          "summary": "川普聲稱炒股是為美國，列舉近期提及之多檔美股明牌供投資人參考。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788741917.A.5C5.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 522,
+          "boo": 42,
+          "day": "2026-09-08"
+        },
+        {
+          "title": "[新聞] 川普拋震撼彈！美伊戰爭若結束　可能留在",
+          "summary": "川普稱美國可留伊朗掌控石油資源，提高能源市場不確定性，布蘭特原油107美元。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1789356395.A.271.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "negative",
+          "push": 231,
+          "boo": 41,
+          "day": "2026-09-15"
+        },
+        {
+          "title": "[新聞] 川普：AI所需唯一護欄是強大又聰明的總統",
+          "summary": "川普發表強硬AI政策言論宣示領先地位，市場期盼止跌反升。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1789397892.A.49C.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 239,
+          "boo": 30,
+          "day": "2026-09-16"
+        },
+        {
+          "title": "[新聞] 川普：共和黨可放手調查黃仁勳 不排除改",
+          "summary": "[新聞] 川普：共和黨可放手調查黃仁勳 不排除改",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796374626.A.2FC.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 222,
+          "boo": 12,
+          "day": "2026-12-05"
+        },
+        {
+          "title": "[新聞] 川普：黃仁勳正經歷地獄煎熬",
+          "summary": "[新聞] 川普：黃仁勳正經歷地獄煎熬",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1794551451.A.1F8.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 200,
+          "boo": 29,
+          "day": "2026-11-15"
+        },
+        {
+          "title": "[新聞] 川普：「把黃仁勳逼太緊」他恐投奔中國！",
+          "summary": "[新聞] 川普：「把黃仁勳逼太緊」他恐投奔中國！",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797757307.A.B12.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 195,
+          "boo": 16,
+          "day": "2026-12-21"
+        },
+        {
+          "title": "[新聞] 美股開盤／川普「支持黃仁勳回鍋」！費半",
+          "summary": "[新聞] 美股開盤／川普「支持黃仁勳回鍋」！費半",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1794841490.A.72D.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 182,
+          "boo": 23,
+          "day": "2026-11-17"
+        },
+        {
+          "title": "[新聞] 川普政府廢除燃氣電廠碳排限制 為AI用電",
+          "summary": "川普政府廢除燃氣電廠碳排限制，為AI資料中心用電鋪路。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1789434450.A.656.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 184,
+          "boo": 14,
+          "day": "2026-09-16"
+        },
+        {
+          "title": "[新聞] 川普再放話！當美國打贏伊朗「油價將暴跌",
+          "summary": "川普預言擊敗伊朗後油價大跌，惟當前布油近百價格高漲",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788849039.A.35D.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "negative",
+          "push": 155,
+          "boo": 36,
+          "day": "2026-09-09"
+        },
+        {
+          "title": "[新聞] 川普再讚黃仁勳偉大人才 加碼爆料還有2款新",
+          "summary": "[新聞] 川普再讚黃仁勳偉大人才 加碼爆料還有2款新",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796008197.A.620.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 177,
+          "boo": 12,
+          "day": "2026-12-01"
+        },
+        {
+          "title": "[新聞] 川普：將不會允許公司在美國境外建造資",
+          "summary": "[新聞] 川普：將不會允許公司在美國境外建造資",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1795263951.A.466.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 170,
+          "boo": 16,
+          "day": "2026-11-22"
+        },
+        {
+          "title": "[新聞] 力挺後又惡搞？川普發文將競選時「遇刺成",
+          "summary": "[新聞] 力挺後又惡搞？川普發文將競選時「遇刺成",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1795481050.A.E17.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 169,
+          "boo": 13,
+          "day": "2026-11-24"
+        },
+        {
+          "title": "[新聞] 川普又又又點名台灣晶片該課重稅200%！",
+          "summary": "川普再度點名台灣晶片應課重稅，政府強調持續推動產業發展與台美合作。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1789054553.A.91F.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "negative",
+          "push": 139,
+          "boo": 28,
+          "day": "2026-09-13"
+        },
+        {
+          "title": "[新聞] 川普認真考慮入股輝達 白宮密切關注黃仁勳",
+          "summary": "[新聞] 川普認真考慮入股輝達 白宮密切關注黃仁勳",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796120636.A.3F7.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 149,
+          "boo": 6,
+          "day": "2026-12-03"
+        },
+        {
+          "title": "[新聞] 川普：黃仁勳不知婚外情對象涉共諜 FBI",
+          "summary": "[新聞] 川普：黃仁勳不知婚外情對象涉共諜 FBI",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1794267231.A.760.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 133,
+          "boo": 11,
+          "day": "2026-11-11"
+        },
+        {
+          "title": "[新聞] 川普：增加對中晶片出口",
+          "summary": "[新聞] 川普：增加對中晶片出口",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797464638.A.BC1.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 119,
+          "boo": 12,
+          "day": "2026-12-18"
+        },
+        {
+          "title": "[新聞] 川普再喊最高稅率300%：全球欺負美國多年",
+          "summary": "[新聞] 川普再喊最高稅率300%：全球欺負美國多年",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796460637.A.E30.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 102,
+          "boo": 24,
+          "day": "2026-12-07"
+        },
+        {
+          "title": "[新聞] 美伊三天內二度交火！川普撂話更大攻擊在",
+          "summary": "美伊三天內二度交火，川普威脅對伊朗發動更大攻擊，中東局勢升溫。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788311422.A.CD2.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "negative",
+          "push": 109,
+          "boo": 8,
+          "day": "2026-09-03"
+        },
+        {
+          "title": "[新聞] 美國政府12日恐全面停擺！川普警告：可",
+          "summary": "[新聞] 美國政府12日恐全面停擺！川普警告：可",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796687605.A.5F4.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 104,
+          "boo": 12,
+          "day": "2026-12-08"
+        },
+        {
+          "title": "[新聞] 輝達暴漲逾30%！　川普持股單日最高「大",
+          "summary": "[新聞] 輝達暴漲逾30%！　川普持股單日最高「大",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1795480594.A.62E.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 101,
+          "boo": 8,
+          "day": "2026-11-24"
+        },
+        {
+          "title": "[新聞] 川普又提「台灣偷晶片」放話兩年後關稅上",
+          "summary": "[新聞] 川普又提「台灣偷晶片」放話兩年後關稅上",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1795531520.A.7BB.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 85,
+          "boo": 19,
+          "day": "2026-11-25"
+        },
+        {
+          "title": "[情報] 川普: 我完全支持超級人工智能(SI)!",
+          "summary": "川普表示百分百支持超級人工智能發展，認為將帶來財富。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1793981552.A.34F.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 88,
+          "boo": 12,
+          "day": "2026-11-08"
+        },
+        {
+          "title": "[新聞] Fed決策前夕！川普再喊降息",
+          "summary": "[新聞] Fed決策前夕！川普再喊降息",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796787021.A.A1A.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 87,
+          "boo": 13,
+          "day": "2026-12-09"
+        },
+        {
+          "title": "[新聞] 美俄烏明重啟和談！川普暗示烏須割地：版圖會不一樣",
+          "summary": "美俄烏即將重啟和談，川普暗示烏克蘭可能須割讓領土才能實現和平。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1794207612.A.A8C.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 87,
+          "boo": 12,
+          "day": "2026-11-10"
+        },
+        {
+          "title": "[新聞] 快訊／川普關稅大刀又來了！台灣入列14國",
+          "summary": "[新聞] 快訊／川普關稅大刀又來了！台灣入列14國",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1795616124.A.D13.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 85,
+          "boo": 8,
+          "day": "2026-11-26"
+        },
+        {
+          "title": "[新聞] 川普：對聯準會失望，但華許真的很難做",
+          "summary": "[新聞] 川普：對聯準會失望，但華許真的很難做",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796914196.A.37C.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 84,
+          "boo": 9,
+          "day": "2026-12-11"
+        },
+        {
+          "title": "[新聞] 川普預告期中選舉後美伊戰事迅速落幕、油",
+          "summary": "川普預測期中選舉後美伊戰事落幕油價大跌，但分析師對此持懷疑態度。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788999003.A.9C8.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 79,
+          "boo": 11,
+          "day": "2026-09-11"
+        },
+        {
+          "title": "Re: [新聞] 川普：AI所需唯一護欄是強大又聰明的總統",
+          "summary": "網友討論川普AI監管政策立場與其對市場信心喊話的意義。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1789401507.A.E6B.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 83,
+          "boo": 7,
+          "day": "2026-09-16"
+        },
+        {
+          "title": "[新聞] 快訊／黃仁勳再赴國會前夕 川普坦言「支",
+          "summary": "[新聞] 快訊／黃仁勳再赴國會前夕 川普坦言「支",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796915647.A.32F.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 72,
+          "boo": 14,
+          "day": "2026-12-11"
+        },
+        {
+          "title": "Re: [新聞] 川普：黃仁勳正經歷地獄煎熬",
+          "summary": "Re: [新聞] 川普：黃仁勳正經歷地獄煎熬",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1794556343.A.923.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 62,
+          "boo": 21,
+          "day": "2026-11-15"
+        }
+      ]
+    },
+    {
       "word": "買賣",
       "count": 109,
       "total_engagement": 7812,
@@ -13324,352 +13665,11 @@
       ]
     },
     {
-      "word": "川普",
-      "count": 106,
-      "total_engagement": 5686,
-      "sources": {
-        "PTT·Stock": 53,
-        "News·Yahoo奇摩財經": 53
-      },
-      "posts": [
-        {
-          "title": "[情報] 川普：我炒股是為了美國",
-          "summary": "川普聲稱炒股是為美國，列舉近期提及之多檔美股明牌供投資人參考。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788741917.A.5C5.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 522,
-          "boo": 42,
-          "day": "2026-09-08"
-        },
-        {
-          "title": "[新聞] 川普拋震撼彈！美伊戰爭若結束　可能留在",
-          "summary": "川普稱美國可留伊朗掌控石油資源，提高能源市場不確定性，布蘭特原油107美元。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1789356395.A.271.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "negative",
-          "push": 231,
-          "boo": 41,
-          "day": "2026-09-15"
-        },
-        {
-          "title": "[新聞] 川普：AI所需唯一護欄是強大又聰明的總統",
-          "summary": "川普發表強硬AI政策言論宣示領先地位，市場期盼止跌反升。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1789397892.A.49C.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "positive",
-          "push": 239,
-          "boo": 30,
-          "day": "2026-09-16"
-        },
-        {
-          "title": "[新聞] 川普：共和黨可放手調查黃仁勳 不排除改",
-          "summary": "[新聞] 川普：共和黨可放手調查黃仁勳 不排除改",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796374626.A.2FC.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 222,
-          "boo": 12,
-          "day": "2026-12-05"
-        },
-        {
-          "title": "[新聞] 川普：黃仁勳正經歷地獄煎熬",
-          "summary": "[新聞] 川普：黃仁勳正經歷地獄煎熬",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794551451.A.1F8.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 200,
-          "boo": 29,
-          "day": "2026-11-15"
-        },
-        {
-          "title": "[新聞] 美股開盤／川普「支持黃仁勳回鍋」！費半",
-          "summary": "[新聞] 美股開盤／川普「支持黃仁勳回鍋」！費半",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794841490.A.72D.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 182,
-          "boo": 23,
-          "day": "2026-11-17"
-        },
-        {
-          "title": "[新聞] 川普政府廢除燃氣電廠碳排限制 為AI用電",
-          "summary": "川普政府廢除燃氣電廠碳排限制，為AI資料中心用電鋪路。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1789434450.A.656.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 184,
-          "boo": 14,
-          "day": "2026-09-16"
-        },
-        {
-          "title": "[新聞] 川普再放話！當美國打贏伊朗「油價將暴跌",
-          "summary": "川普預言擊敗伊朗後油價大跌，惟當前布油近百價格高漲",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788849039.A.35D.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "negative",
-          "push": 155,
-          "boo": 36,
-          "day": "2026-09-09"
-        },
-        {
-          "title": "[新聞] 川普再讚黃仁勳偉大人才 加碼爆料還有2款新",
-          "summary": "[新聞] 川普再讚黃仁勳偉大人才 加碼爆料還有2款新",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796008197.A.620.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 177,
-          "boo": 12,
-          "day": "2026-12-01"
-        },
-        {
-          "title": "[新聞] 川普：將不會允許公司在美國境外建造資",
-          "summary": "[新聞] 川普：將不會允許公司在美國境外建造資",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1795263951.A.466.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 170,
-          "boo": 16,
-          "day": "2026-11-22"
-        },
-        {
-          "title": "[新聞] 力挺後又惡搞？川普發文將競選時「遇刺成",
-          "summary": "[新聞] 力挺後又惡搞？川普發文將競選時「遇刺成",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1795481050.A.E17.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 169,
-          "boo": 13,
-          "day": "2026-11-24"
-        },
-        {
-          "title": "[新聞] 川普又又又點名台灣晶片該課重稅200%！",
-          "summary": "川普再度點名台灣晶片應課重稅，政府強調持續推動產業發展與台美合作。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1789054553.A.91F.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "negative",
-          "push": 139,
-          "boo": 28,
-          "day": "2026-09-13"
-        },
-        {
-          "title": "[新聞] 川普認真考慮入股輝達 白宮密切關注黃仁勳",
-          "summary": "[新聞] 川普認真考慮入股輝達 白宮密切關注黃仁勳",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796120636.A.3F7.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 149,
-          "boo": 6,
-          "day": "2026-12-03"
-        },
-        {
-          "title": "[新聞] 川普：黃仁勳不知婚外情對象涉共諜 FBI",
-          "summary": "[新聞] 川普：黃仁勳不知婚外情對象涉共諜 FBI",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794267231.A.760.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 133,
-          "boo": 11,
-          "day": "2026-11-11"
-        },
-        {
-          "title": "[新聞] 川普：增加對中晶片出口",
-          "summary": "[新聞] 川普：增加對中晶片出口",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797464638.A.BC1.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 119,
-          "boo": 12,
-          "day": "2026-12-18"
-        },
-        {
-          "title": "[新聞] 川普再喊最高稅率300%：全球欺負美國多年",
-          "summary": "[新聞] 川普再喊最高稅率300%：全球欺負美國多年",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796460637.A.E30.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 102,
-          "boo": 24,
-          "day": "2026-12-07"
-        },
-        {
-          "title": "[新聞] 美伊三天內二度交火！川普撂話更大攻擊在",
-          "summary": "美伊三天內二度交火，川普威脅對伊朗發動更大攻擊，中東局勢升溫。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788311422.A.CD2.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "negative",
-          "push": 109,
-          "boo": 8,
-          "day": "2026-09-03"
-        },
-        {
-          "title": "[新聞] 美國政府12日恐全面停擺！川普警告：可",
-          "summary": "[新聞] 美國政府12日恐全面停擺！川普警告：可",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796687605.A.5F4.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 104,
-          "boo": 12,
-          "day": "2026-12-08"
-        },
-        {
-          "title": "[新聞] 輝達暴漲逾30%！　川普持股單日最高「大",
-          "summary": "[新聞] 輝達暴漲逾30%！　川普持股單日最高「大",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1795480594.A.62E.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 101,
-          "boo": 8,
-          "day": "2026-11-24"
-        },
-        {
-          "title": "[新聞] 川普又提「台灣偷晶片」放話兩年後關稅上",
-          "summary": "[新聞] 川普又提「台灣偷晶片」放話兩年後關稅上",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1795531520.A.7BB.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 85,
-          "boo": 19,
-          "day": "2026-11-25"
-        },
-        {
-          "title": "[情報] 川普: 我完全支持超級人工智能(SI)!",
-          "summary": "川普表示百分百支持超級人工智能發展，認為將帶來財富。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1793981552.A.34F.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "positive",
-          "push": 88,
-          "boo": 12,
-          "day": "2026-11-08"
-        },
-        {
-          "title": "[新聞] Fed決策前夕！川普再喊降息",
-          "summary": "[新聞] Fed決策前夕！川普再喊降息",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796787021.A.A1A.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 87,
-          "boo": 13,
-          "day": "2026-12-09"
-        },
-        {
-          "title": "[新聞] 美俄烏明重啟和談！川普暗示烏須割地：版圖會不一樣",
-          "summary": "美俄烏即將重啟和談，川普暗示烏克蘭可能須割讓領土才能實現和平。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794207612.A.A8C.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 87,
-          "boo": 12,
-          "day": "2026-11-10"
-        },
-        {
-          "title": "[新聞] 快訊／川普關稅大刀又來了！台灣入列14國",
-          "summary": "[新聞] 快訊／川普關稅大刀又來了！台灣入列14國",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1795616124.A.D13.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 85,
-          "boo": 8,
-          "day": "2026-11-26"
-        },
-        {
-          "title": "[新聞] 川普：對聯準會失望，但華許真的很難做",
-          "summary": "[新聞] 川普：對聯準會失望，但華許真的很難做",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796914196.A.37C.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 84,
-          "boo": 9,
-          "day": "2026-12-11"
-        },
-        {
-          "title": "[新聞] 川普預告期中選舉後美伊戰事迅速落幕、油",
-          "summary": "川普預測期中選舉後美伊戰事落幕油價大跌，但分析師對此持懷疑態度。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1788999003.A.9C8.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 79,
-          "boo": 11,
-          "day": "2026-09-11"
-        },
-        {
-          "title": "Re: [新聞] 川普：AI所需唯一護欄是強大又聰明的總統",
-          "summary": "網友討論川普AI監管政策立場與其對市場信心喊話的意義。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1789401507.A.E6B.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 83,
-          "boo": 7,
-          "day": "2026-09-16"
-        },
-        {
-          "title": "[新聞] 快訊／黃仁勳再赴國會前夕 川普坦言「支",
-          "summary": "[新聞] 快訊／黃仁勳再赴國會前夕 川普坦言「支",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796915647.A.32F.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 72,
-          "boo": 14,
-          "day": "2026-12-11"
-        },
-        {
-          "title": "Re: [新聞] 川普：黃仁勳正經歷地獄煎熬",
-          "summary": "Re: [新聞] 川普：黃仁勳正經歷地獄煎熬",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794556343.A.923.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 62,
-          "boo": 21,
-          "day": "2026-11-15"
-        },
-        {
-          "title": "[新聞] 川普出席台積電擴廠典禮",
-          "summary": "[新聞] 川普出席台積電擴廠典禮",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796450129.A.F17.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 73,
-          "boo": 9,
-          "day": "2026-12-07"
-        }
-      ]
-    },
-    {
       "word": "萬元",
-      "count": 105,
+      "count": 106,
       "total_engagement": 1037,
       "sources": {
-        "News·Yahoo奇摩財經": 76,
+        "News·Yahoo奇摩財經": 77,
         "PTT·Stock": 19,
         "PTT·Bank_Service": 10
       },
@@ -13936,7 +13936,7 @@
           "sentiment": "neutral",
           "push": 5,
           "boo": 1,
-          "day": "2026-12-20"
+          "day": "2026-12-21"
         },
         {
           "title": "[新聞] 永豐爆帳戶「臉部掃描自動確認」盜轉10萬元！ 已多名用戶受",
@@ -14350,7 +14350,7 @@
     {
       "word": "指數",
       "count": 103,
-      "total_engagement": 3823,
+      "total_engagement": 3842,
       "sources": {
         "News·Yahoo奇摩財經": 74,
         "PTT·Stock": 29
@@ -14467,6 +14467,17 @@
           "day": "2026-09-08"
         },
         {
+          "title": "[標的] 加權指數 多 Nasdaq出現歷史訊號",
+          "summary": "[標的] 加權指數 多 Nasdaq出現歷史訊號",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797695653.A.3B3.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 66,
+          "boo": 13,
+          "day": "2026-12-21"
+        },
+        {
           "title": "[新聞] 國安基金出手了！指數震盪逾1700點 盤中6",
           "summary": "[新聞] 國安基金出手了！指數震盪逾1700點 盤中6",
           "url": "https://www.ptt.cc/bbs/Stock/M.1794890038.A.589.html",
@@ -14487,17 +14498,6 @@
           "push": 61,
           "boo": 14,
           "day": "2026-12-14"
-        },
-        {
-          "title": "[標的] 加權指數 多 Nasdaq出現歷史訊號",
-          "summary": "[標的] 加權指數 多 Nasdaq出現歷史訊號",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797695653.A.3B3.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 48,
-          "boo": 12,
-          "day": "2026-12-20"
         },
         {
           "title": "[請益] 大跌抄底：指數or個股？",
@@ -15026,14 +15026,14 @@
           "sentiment": "neutral",
           "push": 29,
           "boo": 9,
-          "day": "2026-12-20"
+          "day": "2026-12-21"
         }
       ]
     },
     {
       "word": "央行",
       "count": 94,
-      "total_engagement": 3519,
+      "total_engagement": 3523,
       "sources": {
         "News·Yahoo奇摩財經": 44,
         "PTT·Stock": 38,
@@ -15344,9 +15344,9 @@
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
-          "push": 39,
+          "push": 41,
           "boo": 6,
-          "day": "2026-12-20"
+          "day": "2026-12-21"
         },
         {
           "title": "Re: [請益] 台灣央行的貨幣政策是否已陷入低息陷阱?",
@@ -15368,17 +15368,17 @@
           "sentiment": "neutral",
           "push": 29,
           "boo": 9,
-          "day": "2026-12-20"
+          "day": "2026-12-21"
         }
       ]
     },
     {
       "word": "法人",
-      "count": 92,
+      "count": 93,
       "total_engagement": 8679,
       "sources": {
         "PTT·Stock": 49,
-        "News·Yahoo奇摩財經": 43
+        "News·Yahoo奇摩財經": 44
       },
       "posts": [
         {
@@ -16056,10 +16056,10 @@
     },
     {
       "word": "國安",
-      "count": 85,
-      "total_engagement": 6965,
+      "count": 86,
+      "total_engagement": 7060,
       "sources": {
-        "PTT·Stock": 70,
+        "PTT·Stock": 71,
         "News·Yahoo奇摩財經": 15
       },
       "posts": [
@@ -16317,6 +16317,17 @@
           "day": "2026-11-20"
         },
         {
+          "title": "[新聞] 國安基金「5000億護盤銀彈」遇1攻擊慘了",
+          "summary": "[新聞] 國安基金「5000億護盤銀彈」遇1攻擊慘了",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797747238.A.C67.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 72,
+          "boo": 23,
+          "day": "2026-12-21"
+        },
+        {
           "title": "Re: [新聞] 快訊/國安基金罕見假日喊話！財部喊「已",
           "summary": "Re: [新聞] 快訊/國安基金罕見假日喊話！財部喊「已",
           "url": "https://www.ptt.cc/bbs/Stock/M.1795248253.A.7A6.html",
@@ -16369,7 +16380,7 @@
           "sentiment": "neutral",
           "push": 77,
           "boo": 7,
-          "day": "2026-12-20"
+          "day": "2026-12-21"
         },
         {
           "title": "[新聞] 外資連8砍7957億！台股逆漲1960點　國安",
@@ -16381,27 +16392,16 @@
           "push": 70,
           "boo": 11,
           "day": "2026-11-10"
-        },
-        {
-          "title": "[新聞] 國安基金護盤逾1個月、台股仍未止跌！龔",
-          "summary": "[新聞] 國安基金護盤逾1個月、台股仍未止跌！龔",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797388086.A.D77.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 65,
-          "boo": 15,
-          "day": "2026-12-17"
         }
       ]
     },
     {
       "word": "投信",
-      "count": 83,
-      "total_engagement": 1533,
+      "count": 84,
+      "total_engagement": 1534,
       "sources": {
         "PTT·Stock": 75,
-        "News·Yahoo奇摩財經": 8
+        "News·Yahoo奇摩財經": 9
       },
       "posts": [
         {
@@ -16614,6 +16614,17 @@
           "day": "2026-11-11"
         },
         {
+          "title": "[請益] 為何投信外資很少目標一致？",
+          "summary": "[請益] 為何投信外資很少目標一致？",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797592126.A.ED8.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "neutral",
+          "push": 26,
+          "boo": 9,
+          "day": "2026-12-21"
+        },
+        {
           "title": "[情報] 0910 上市投信買賣超排行",
           "summary": "投信買超排行榜，聯電、台新金、台塑化等居前，永豐金買超1,449張。",
           "url": "https://www.ptt.cc/bbs/Stock/M.1789023606.A.D48.html",
@@ -16634,17 +16645,6 @@
           "push": 29,
           "boo": 5,
           "day": "2026-09-16"
-        },
-        {
-          "title": "[請益] 為何投信外資很少目標一致？",
-          "summary": "[請益] 為何投信外資很少目標一致？",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797592126.A.ED8.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 26,
-          "boo": 8,
-          "day": "2026-12-20"
         },
         {
           "title": "[情報] 0916 上市投信買賣超排行",
@@ -16737,343 +16737,344 @@
       ]
     },
     {
-      "word": "創作",
+      "word": "專家",
       "count": 83,
-      "total_engagement": 4035,
+      "total_engagement": 1479,
       "sources": {
-        "PTT·Stock": 82,
-        "News·Yahoo奇摩財經": 1
+        "News·Yahoo奇摩財經": 63,
+        "PTT·Stock": 17,
+        "PTT·Bank_Service": 3
       },
       "posts": [
         {
-          "title": "[閒聊] 2026/09/15 盤後閒聊",
-          "summary": "2026/09/15台股下跌351點至45511點，成交量6034億，附帶盤後詩詞文學創作。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1789452003.A.B9F.html",
+          "title": "[新聞] 股票一直跌！專家 點名2檔：買夠 多就無",
+          "summary": "[新聞] 股票一直跌！專家 點名2檔：買夠 多就無",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1795760399.A.683.html",
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
-          "push": 792,
-          "boo": 113,
-          "day": "2026-09-16"
-        },
-        {
-          "title": "[創作] 做了一個鄉民韭菜公園網站",
-          "summary": "[創作] 做了一個鄉民韭菜公園網站",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796870517.A.AA3.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 665,
-          "boo": 6,
-          "day": "2026-12-10"
-        },
-        {
-          "title": "[創作] NVIDIA (飛兒樂團)",
-          "summary": "[創作] NVIDIA (飛兒樂團)",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794828470.A.9CA.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 315,
-          "boo": 2,
-          "day": "2026-11-17"
-        },
-        {
-          "title": "[創作] 傳中國軍方使用 Excel 編列軍費",
-          "summary": "[創作] 傳中國軍方使用 Excel 編列軍費",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797409560.A.1E3.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 261,
+          "push": 144,
           "boo": 30,
-          "day": "2026-12-17"
+          "day": "2026-11-29"
         },
         {
-          "title": "[創作] 股版閒聊彈幕",
-          "summary": "[創作] 股版閒聊彈幕",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796604929.A.1CA.html",
+          "title": "[新聞] 國巨恐慘崩到200多元？專家喊「1原因」：",
+          "summary": "分析師警告國巨恐崩至200多元，半年線形成強烈反壓，明日起加速下跌。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788951621.A.3EF.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "negative",
+          "push": 137,
+          "boo": 31,
+          "day": "2026-09-10"
+        },
+        {
+          "title": "[新聞] 台股千點血洗還沒完！專家預言下週更猛烈",
+          "summary": "[新聞] 台股千點血洗還沒完！專家預言下週更猛烈",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796547271.A.8BA.html",
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
-          "push": 248,
-          "boo": 2,
+          "push": 117,
+          "boo": 42,
           "day": "2026-12-07"
         },
         {
-          "title": "[創作] 閒聊語音版",
-          "summary": "[創作] 閒聊語音版",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796694740.A.2D0.html",
+          "title": "[新聞] 央行12/17恐吹升息風！專家估連升2至3次",
+          "summary": "[新聞] 央行12/17恐吹升息風！專家估連升2至3次",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796567435.A.D66.html",
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
-          "push": 161,
-          "boo": 4,
-          "day": "2026-12-08"
+          "push": 119,
+          "boo": 34,
+          "day": "2026-12-07"
         },
         {
-          "title": "[創作] 黃仁勳這次是被迫背了一個黑鍋",
-          "summary": "[創作] 黃仁勳這次是被迫背了一個黑鍋",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796212744.A.C0F.html",
+          "title": "[新聞] AI或已在密碼學取得重大突破！專家示警銀",
+          "summary": "[新聞] AI或已在密碼學取得重大突破！專家示警銀",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1795953937.A.CA1.html",
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
-          "push": 128,
-          "boo": 10,
-          "day": "2026-12-03"
-        },
-        {
-          "title": "[創作] 今天大跌那家人最受傷?",
-          "summary": "[創作] 今天大跌那家人最受傷?",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796987015.A.957.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 91,
+          "push": 96,
           "boo": 11,
-          "day": "2026-12-13"
+          "day": "2026-11-30"
         },
         {
-          "title": "[創作] 盤勢偏空 (九九-藍色天空)",
-          "summary": "[創作] 盤勢偏空 (九九-藍色天空)",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1795685127.A.DD9.html",
+          "title": "[新聞] 台股2天狂彈今幾乎吐光！專家示警：空頭",
+          "summary": "[新聞] 台股2天狂彈今幾乎吐光！專家示警：空頭",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797580462.A.148.html",
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
-          "push": 87,
-          "boo": 10,
-          "day": "2026-11-27"
+          "push": 51,
+          "boo": 52,
+          "day": "2026-12-20"
         },
         {
-          "title": "[創作] 做了一個網頁看股版的恐慌溫度",
-          "summary": "[創作] 做了一個網頁看股版的恐慌溫度",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796633120.A.4C7.html",
+          "title": "[新聞] 下周一狂噴1000點？  「5檔護盤股」反彈",
+          "summary": "專家指出國安基金進場下台灣50、中型100與台股F5（台積電、鴻海、台達電、聯發科、大立光）有望受惠。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1794109988.A.AE3.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "positive",
+          "push": 75,
+          "boo": 17,
+          "day": "2026-11-09"
+        },
+        {
+          "title": "[新聞] 台股創史上第四跌點 專家示警：空頭大屠",
+          "summary": "[新聞] 台股創史上第四跌點 專家示警：空頭大屠",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796642593.A.98A.html",
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
-          "push": 90,
-          "boo": 0,
+          "push": 64,
+          "boo": 26,
           "day": "2026-12-08"
         },
         {
-          "title": "[創作] 鬼‧迷‧勳‧竅",
-          "summary": "[創作] 鬼‧迷‧勳‧竅",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794814373.A.891.html",
+          "title": "[新聞] 美升息訊號亂飛 台灣央行半碼待命？ 專家",
+          "summary": "Fed九月升息機率升高但仍取決於通膨數據，台灣央行可能半碼待命因應美國政策。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1788944718.A.E2A.html",
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
-          "push": 81,
-          "boo": 0,
-          "day": "2026-11-17"
+          "push": 73,
+          "boo": 2,
+          "day": "2026-09-10"
         },
         {
-          "title": "[創作] 我們的AI",
-          "summary": "[創作] 我們的AI",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794873236.A.6FD.html",
+          "title": "[新聞] 才喊0050換009816突改口！財經專家宣布",
+          "summary": "[新聞] 才喊0050換009816突改口！財經專家宣布",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796553896.A.D9F.html",
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
           "push": 52,
-          "boo": 0,
-          "day": "2026-11-17"
+          "boo": 10,
+          "day": "2026-12-07"
         },
         {
-          "title": "[創作]綠的啊(F.I.R Lydia)",
-          "summary": "[創作]綠的啊(F.I.R Lydia)",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1795613803.A.6F0.html",
+          "title": "[新聞] 專家：黃仁勳「背板明牌」7檔台股危險",
+          "summary": "[新聞] 專家：黃仁勳「背板明牌」7檔台股危險",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1794624173.A.2BD.html",
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
-          "push": 45,
-          "boo": 0,
-          "day": "2026-11-26"
+          "push": 46,
+          "boo": 13,
+          "day": "2026-11-15"
         },
         {
-          "title": "[創作］不凡",
-          "summary": "[創作］不凡",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794841677.A.754.html",
+          "title": "[新聞] 專家：台灣央行還有升息空間 估再調高利",
+          "summary": "[新聞] 專家：台灣央行還有升息空間 估再調高利",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797642158.A.202.html",
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
-          "push": 42,
-          "boo": 0,
-          "day": "2026-11-17"
+          "push": 41,
+          "boo": 6,
+          "day": "2026-12-21"
         },
         {
-          "title": "[創作] 買久見仁勳 梁靜茹",
-          "summary": "[創作] 買久見仁勳 梁靜茹",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794813408.A.BF8.html",
+          "title": "Re: [新聞] AI或已在密碼學取得重大突破！專家示警銀",
+          "summary": "Re: [新聞] AI或已在密碼學取得重大突破！專家示警銀",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1795992694.A.37A.html",
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
-          "push": 39,
-          "boo": 3,
-          "day": "2026-11-17"
+          "push": 36,
+          "boo": 10,
+          "day": "2026-11-30"
         },
         {
-          "title": "[創作] 《沒有仁勳的日子》x MV影片",
-          "summary": "[創作] 《沒有仁勳的日子》x MV影片",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1795007981.A.A37.html",
+          "title": "[新聞] 幕後》永豐銀427筆款被轉走，專家透露原因是「這個」",
+          "summary": "[新聞] 幕後》永豐銀427筆款被轉走，專家透露原因是「這個」",
+          "url": "https://www.ptt.cc/bbs/Bank_Service/M.1793718189.A.A9C.html",
           "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 38,
-          "boo": 0,
-          "day": "2026-11-19"
-        },
-        {
-          "title": "[創作] 五萬勒 （雨夜花）",
-          "summary": "[創作] 五萬勒 （雨夜花）",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794809107.A.D43.html",
-          "platform": "PTT",
-          "board": "Stock",
+          "board": "Bank_Service",
           "sentiment": "neutral",
           "push": 34,
-          "boo": 1,
-          "day": "2026-11-17"
-        },
-        {
-          "title": "[創作] 爸你回來了",
-          "summary": "[創作] 爸你回來了",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1797488803.A.116.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 33,
           "boo": 2,
-          "day": "2026-12-18"
+          "day": "2026-12-01"
         },
         {
-          "title": "[創作] 更多的仁勳爸爸金句 梗圖",
-          "summary": "[創作] 更多的仁勳爸爸金句 梗圖",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794556208.A.BA3.html",
+          "title": "[新聞] 散戶抄底信心爆棚 專家憂是牛市末期警訊",
+          "summary": "[新聞] 散戶抄底信心爆棚 專家憂是牛市末期警訊",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1796379861.A.CFC.html",
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
           "push": 28,
-          "boo": 3,
-          "day": "2026-11-15"
+          "boo": 1,
+          "day": "2026-12-05"
         },
         {
-          "title": "[創作] Love Options",
-          "summary": "[創作] Love Options",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1795623655.A.9E6.html",
+          "title": "[新聞] 韓股專家信心喊話了！KOSPI明年有望回升",
+          "summary": "[新聞] 韓股專家信心喊話了！KOSPI明年有望回升",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1797328251.A.DA2.html",
           "platform": "PTT",
           "board": "Stock",
           "sentiment": "neutral",
-          "push": 29,
+          "push": 26,
+          "boo": 3,
+          "day": "2026-12-16"
+        },
+        {
+          "title": "Re: [新聞] 美升息訊號亂飛 台灣央行半碼待命？ 專家",
+          "summary": "市場對央行升息預期不一，投資人認為台灣央行態度保守，難以跟進Fed升息。",
+          "url": "https://www.ptt.cc/bbs/Stock/M.1789025508.A.2D4.html",
+          "platform": "PTT",
+          "board": "Stock",
+          "sentiment": "negative",
+          "push": 23,
+          "boo": 3,
+          "day": "2026-09-11"
+        },
+        {
+          "title": "[新聞] 下載App存款被盜轉　專家：銀行憑什麼認",
+          "summary": "[新聞] 下載App存款被盜轉　專家：銀行憑什麼認",
+          "url": "https://www.ptt.cc/bbs/Bank_Service/M.1796346017.A.B77.html",
+          "platform": "PTT",
+          "board": "Bank_Service",
+          "sentiment": "neutral",
+          "push": 16,
+          "boo": 3,
+          "day": "2026-12-21"
+        },
+        {
+          "title": "[新聞] 銀行資安警報連環響！ATM、金融卡也要升級 專家揭汰換關鍵",
+          "summary": "[新聞] 銀行資安警報連環響！ATM、金融卡也要升級 專家揭汰換關鍵",
+          "url": "https://www.ptt.cc/bbs/Bank_Service/M.1797766134.A.7E0.html",
+          "platform": "PTT",
+          "board": "Bank_Service",
+          "sentiment": "neutral",
+          "push": 5,
           "boo": 0,
-          "day": "2026-11-26"
+          "day": "2026-12-21"
         },
         {
-          "title": "[創作] 老天爺啊漢測讓我中一張",
-          "summary": "網友創作祈求漢聲測驗通過，承諾變得有禮貌善良之創意文。",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1789395903.A.BD4.html",
-          "platform": "PTT",
-          "board": "Stock",
+          "title": "台達電「品質風暴」震撼市場！崩跌一天大逆轉 專家揭內幕",
+          "summary": "台達電疑似產品品質問題股價重挫7%，隨後發布重大訊息澄清營運無影響。",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E9%81%94%E9%9B%BB-%E5%93%81%E8%B3%AA%E9%A2%A8%E6%9A%B4-%E9%9C%87%E6%92%BC%E5%B8%82%E5%A0%B4-%E5%B4%A9%E8%B7%8C-%E5%A4%A9%E5%A4%A7%E9%80%86%E8%BD%89-083742396.html",
+          "platform": "News",
+          "board": "Yahoo奇摩財經",
+          "sentiment": "negative",
+          "push": 0,
+          "boo": 0,
+          "day": "2026-09-03"
+        },
+        {
+          "title": "陸將公布8月進出口 專家：出口年增率上看30％",
+          "summary": "大陸8月出口年增率有望達30%，AI晶片與汽車出口持續成長。",
+          "url": "https://tw.stock.yahoo.com/news/%E9%99%B8%E5%B0%87%E5%85%AC%E5%B8%838%E6%9C%88%E9%80%B2%E5%87%BA%E5%8F%A3-%E5%B0%88%E5%AE%B6-%E5%87%BA%E5%8F%A3%E5%B9%B4%E5%A2%9E%E7%8E%87%E4%B8%8A%E7%9C%8B30-000230303.html",
+          "platform": "News",
+          "board": "Yahoo奇摩財經",
+          "sentiment": "positive",
+          "push": 0,
+          "boo": 0,
+          "day": "2026-09-06"
+        },
+        {
+          "title": "逾四成八美國銀行信用品質惡化 專家示警信用風險漸增",
+          "summary": "美國近半數銀行信用品質惡化，信用風險逐步增加。",
+          "url": "https://tw.stock.yahoo.com/news/%E9%80%BE%E5%9B%9B%E6%88%90%E5%85%AB%E7%BE%8E%E5%9C%8B%E9%8A%80%E8%A1%8C%E4%BF%A1%E7%94%A8%E5%93%81%E8%B3%AA%E6%83%A1%E5%8C%96-%E5%B0%88%E5%AE%B6%E7%A4%BA%E8%AD%A6%E4%BF%A1%E7%94%A8%E9%A2%A8%E9%9A%AA%E6%BC%B8%E5%A2%9E-004010903.html",
+          "platform": "News",
+          "board": "Yahoo奇摩財經",
+          "sentiment": "negative",
+          "push": 0,
+          "boo": 0,
+          "day": "2026-09-08"
+        },
+        {
+          "title": "營收意外月減引爆跳車潮！台達電失守多條均線「專家驚曝3道關鍵防線價位」法人定調：短線看另一檔更安全",
+          "summary": "台達電因營收意外月減引發跳車潮，股價重挫失守多條均線。",
+          "url": "https://tw.stock.yahoo.com/news/%E7%87%9F%E6%94%B6%E6%84%8F%E5%A4%96%E6%9C%88%E6%B8%9B%E5%BC%95%E7%88%86%E8%B7%B3%E8%BB%8A%E6%BD%AE-%E5%8F%B0%E9%81%94%E9%9B%BB%E5%A4%B1%E5%AE%88%E5%A4%9A%E6%A2%9D%E5%9D%87%E7%B7%9A-%E5%B0%88%E5%AE%B6%E9%A9%9A%E6%9B%9D3%E9%81%93%E9%97%9C%E9%8D%B5%E9%98%B2%E7%B7%9A%E5%83%B9%E4%BD%8D-%E6%B3%95%E4%BA%BA%E5%AE%9A%E8%AA%BF-%E7%9F%AD%E7%B7%9A%E7%9C%8B%E5%8F%A6-220030596.html",
+          "platform": "News",
+          "board": "Yahoo奇摩財經",
+          "sentiment": "negative",
+          "push": 0,
+          "boo": 0,
+          "day": "2026-09-12"
+        },
+        {
+          "title": "專家指不管聯準會升不升息金價都會漲　有望往5000美元邁進",
+          "summary": "分析師認為無論聯準會升不升息，金價都會漲，有望往5000美元邁進。",
+          "url": "https://tw.stock.yahoo.com/news/%E5%B0%88%E5%AE%B6%E6%8C%87%E4%B8%8D%E7%AE%A1%E8%81%AF%E6%BA%96%E6%9C%83%E5%8D%87%E4%B8%8D%E5%8D%87%E6%81%AF%E9%87%91%E5%83%B9%E9%83%BD%E6%9C%83%E6%BC%B2-%E6%9C%89%E6%9C%9B%E5%BE%805000%E7%BE%8E%E5%85%83%E9%82%81%E9%80%B2-075000594.html",
+          "platform": "News",
+          "board": "Yahoo奇摩財經",
           "sentiment": "neutral",
-          "push": 24,
-          "boo": 3,
+          "push": 0,
+          "boo": 0,
           "day": "2026-09-16"
         },
         {
-          "title": "[創作］改編網路送孟浩然之廣陵",
-          "summary": "[創作］改編網路送孟浩然之廣陵",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794588414.A.8F6.html",
-          "platform": "PTT",
-          "board": "Stock",
+          "title": "美中專家倡議AI軍事「三道護欄」，核武管控劃紅線並設事故熱線",
+          "summary": "美中安全專家提出AI軍事安全機制，包括核武紅線、人類控制及事故熱線。",
+          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E4%B8%AD%E5%B0%88%E5%AE%B6%E5%80%A1%E8%AD%B0ai%E8%BB%8D%E4%BA%8B-%E4%B8%89%E9%81%93%E8%AD%B7%E6%AC%84-%E6%A0%B8%E6%AD%A6%E7%AE%A1%E6%8E%A7%E5%8A%83%E7%B4%85%E7%B7%9A%E4%B8%A6%E8%A8%AD%E4%BA%8B%E6%95%85%E7%86%B1%E7%B7%9A-045436779.html",
+          "platform": "News",
+          "board": "Yahoo奇摩財經",
           "sentiment": "neutral",
-          "push": 25,
-          "boo": 1,
-          "day": "2026-11-15"
-        },
-        {
-          "title": "[創作] 成功嶺之歌 （國巨）",
-          "summary": "[創作] 成功嶺之歌 （國巨）",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794809470.A.806.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 25,
+          "push": 0,
           "boo": 0,
-          "day": "2026-11-17"
+          "day": "2026-09-17"
         },
         {
-          "title": "[創作] 蠟筆小新 主題曲",
-          "summary": "[創作] 蠟筆小新 主題曲",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794915940.A.7CC.html",
-          "platform": "PTT",
-          "board": "Stock",
+          "title": "住11樓以上照樣有蟑螂！專家揭3大入侵路線",
+          "summary": "日本調查顯示高樓層仍可能出現蟑螂，可沿管線與包裹入侵。",
+          "url": "https://tw.news.yahoo.com/%E4%BD%8F11%E6%A8%93%E4%BB%A5%E4%B8%8A%E7%85%A7%E6%A8%A3%E6%9C%89%E8%9F%91%E8%9E%82-%E5%B0%88%E5%AE%B6%E6%8F%AD3%E5%A4%A7%E5%85%A5%E4%BE%B5%E8%B7%AF%E7%B7%9A-000000762.html",
+          "platform": "News",
+          "board": "Yahoo奇摩財經",
           "sentiment": "neutral",
-          "push": 25,
+          "push": 0,
           "boo": 0,
-          "day": "2026-11-18"
+          "day": "2026-09-18"
         },
         {
-          "title": "[創作] 如何手搓自己專用的看盤軟體",
-          "summary": "[創作] 如何手搓自己專用的看盤軟體",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796108127.A.BDE.html",
-          "platform": "PTT",
-          "board": "Stock",
+          "title": "美ETF市場資產衝破16兆美元 專家警示新產品「更像賭博」",
+          "summary": "美國ETF市場規模突破16兆美元，專家警示複雜產品風險。",
+          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8Eetf%E5%B8%82%E5%A0%B4%E8%B3%87%E7%94%A2%E8%A1%9D%E7%A0%B416%E5%85%86%E7%BE%8E%E5%85%83-%E5%B0%88%E5%AE%B6%E8%AD%A6%E7%A4%BA%E6%96%B0%E7%94%A2%E5%93%81-%E6%9B%B4%E5%83%8F%E8%B3%AD%E5%8D%9A-235848139.html",
+          "platform": "News",
+          "board": "Yahoo奇摩財經",
           "sentiment": "neutral",
-          "push": 24,
+          "push": 0,
           "boo": 0,
-          "day": "2026-12-01"
+          "day": "2026-09-19"
         },
         {
-          "title": "[創作] 蛙蛙公園",
-          "summary": "[創作] 蛙蛙公園",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796908437.A.C3F.html",
-          "platform": "PTT",
-          "board": "Stock",
+          "title": "名師操盤》下周暴賺密碼？專家押「7檔潛力黑馬」這家CPO爆新成長曲線",
+          "summary": "國際利空衝擊台股，專家分析下周投資機會與潛力個股走勢。",
+          "url": "https://tw.stock.yahoo.com/news/%E5%90%8D%E5%B8%AB%E6%93%8D%E7%9B%A4-%E4%B8%8B%E5%91%A8%E6%9A%B4%E8%B3%BA%E5%AF%86%E7%A2%BC-%E5%B0%88%E5%AE%B6%E6%8A%BC-7%E6%AA%94%E6%BD%9B%E5%8A%9B%E9%BB%91%E9%A6%AC-%E9%80%99%E5%AE%B6cpo%E7%88%86%E6%96%B0%E6%88%90%E9%95%B7%E6%9B%B2%E7%B7%9A-220530600.html",
+          "platform": "News",
+          "board": "Yahoo奇摩財經",
           "sentiment": "neutral",
-          "push": 23,
+          "push": 0,
           "boo": 0,
-          "day": "2026-12-11"
+          "day": "2026-09-20"
         },
         {
-          "title": "[創作] 勳不了情 (新不了情)-萬芳",
-          "summary": "[創作] 勳不了情 (新不了情)-萬芳",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794573063.A.581.html",
-          "platform": "PTT",
-          "board": "Stock",
+          "title": "習近平「有狀況」可能性很大？ 專家：早期訊號出來了",
+          "summary": "專家分析習近平可能出現狀況徵兆，警示政局轉折點。",
+          "url": "https://tw.stock.yahoo.com/news/%E7%BF%92%E8%BF%91%E5%B9%B3-%E6%9C%89%E7%8B%80%E6%B3%81-%E5%8F%AF%E8%83%BD%E6%80%A7%E5%BE%88%E5%A4%A7-%E5%B0%88%E5%AE%B6-%E6%97%A9%E6%9C%9F%E8%A8%8A%E8%99%9F%E5%87%BA%E4%BE%86%E4%BA%86-002700720.html",
+          "platform": "News",
+          "board": "Yahoo奇摩財經",
           "sentiment": "neutral",
-          "push": 21,
-          "boo": 1,
-          "day": "2026-11-15"
-        },
-        {
-          "title": "[創作] 三天三夜",
-          "summary": "[創作] 三天三夜",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1795451584.A.1E3.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 22,
+          "push": 0,
           "boo": 0,
-          "day": "2026-11-24"
+          "day": "2026-09-21"
         },
         {
-          "title": "[創作] 黃樂的出帆 (台語老歌)",
-          "summary": "[創作] 黃樂的出帆 (台語老歌)",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1794917738.A.5BD.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 21,
+          "title": "美國經濟衰退難免？專家：長期投資標普500仍能獲利豐厚",
+          "summary": "專家認為儘管經濟衰退風險存在，長期投資標普500仍能為投資人帶來可觀報酬。",
+          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E7%B6%93%E6%BF%9F%E8%A1%B0%E9%80%80%E9%9B%A3%E5%85%8D-%E5%B0%88%E5%AE%B6-%E9%95%B7%E6%9C%9F%E6%8A%95%E8%B3%87%E6%A8%99%E6%99%AE500%E4%BB%8D%E8%83%BD%E7%8D%B2%E5%88%A9%E8%B1%90%E5%8E%9A-065845239.html",
+          "platform": "News",
+          "board": "Yahoo奇摩財經",
+          "sentiment": "positive",
+          "push": 0,
           "boo": 0,
-          "day": "2026-11-18"
-        },
-        {
-          "title": "Re: [創作] 閒聊語音版",
-          "summary": "Re: [創作] 閒聊語音版",
-          "url": "https://www.ptt.cc/bbs/Stock/M.1796820510.A.8A8.html",
-          "platform": "PTT",
-          "board": "Stock",
-          "sentiment": "neutral",
-          "push": 19,
-          "boo": 1,
-          "day": "2026-12-10"
+          "day": "2026-09-24"
         }
       ]
     }
