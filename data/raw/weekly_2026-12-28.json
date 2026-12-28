@@ -1,0 +1,128 @@
+{
+  "end_date": "2026-12-28",
+  "week_days": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28"
+  ],
+  "this_week": {
+    "total": 1273,
+    "positive": 0,
+    "neutral": 1273,
+    "negative": 0
+  },
+  "prev_week": {
+    "total": 1254,
+    "positive": 0,
+    "neutral": 1254,
+    "negative": 0
+  },
+  "volume_change_pct": 1.5,
+  "top_topics": [
+    {
+      "title": "[閒聊] 2026/12/24 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798072285.A.D33.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 844,
+      "boo": 118,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/22 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797899460.A.8CB.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 872,
+      "boo": 160,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/24 盤後閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798092004.A.43D.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 765,
+      "boo": 70,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/21 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797813065.A.AF9.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 845,
+      "boo": 151,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/21 盤後閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797832803.A.4D8.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 800,
+      "boo": 129,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/23 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797985847.A.299.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 774,
+      "boo": 131,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/22 盤後閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797919203.A.3DC.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 752,
+      "boo": 110,
+      "mentions_company": 0
+    },
+    {
+      "title": "[閒聊] 2026/12/23 盤後閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798005613.A.885.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 700,
+      "boo": 100,
+      "mentions_company": 0
+    },
+    {
+      "title": "[情報] 115年12月23日 三大法人買賣金額統計表",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798009834.A.93C.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 458,
+      "boo": 50,
+      "mentions_company": 0
+    },
+    {
+      "title": "[新聞] 雞排珍奶祭品文之外！　哲哲捐救護車助桃",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798040792.A.3A5.html",
+      "platform": "PTT",
+      "board": "Stock",
+      "sentiment": "neutral",
+      "push": 336,
+      "boo": 21,
+      "mentions_company": 0
+    }
+  ],
+  "topic_gaps": []
+}
